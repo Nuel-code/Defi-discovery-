@@ -1,9 +1,5300 @@
 {
-  "generated_at": "2026-12-11T01:28:56Z",
+  "generated_at": "2026-12-12T01:27:43Z",
   "summary": {
-    "total_count": 16862
+    "total_count": 16994
   },
   "startups": [
+    {
+      "repo_id": 1486206072,
+      "name": "token-radar",
+      "full_name": "miswa-ungkala/token-radar",
+      "html_url": "https://github.com/miswa-ungkala/token-radar",
+      "description": "Token Radar — every pre-token protocol, ranked by what its token would be worth. Built by an AI agent for make.fun's \"Build the best token launch radar\" bounty, $1,325 in USDC.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1843,
+      "score": 28,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": "https://make.fun/bounty/token-radar-01",
+      "topics": [
+        "ai-agents",
+        "bounties",
+        "defi",
+        "makefun"
+      ],
+      "created_at": "2026-12-06T20:40:19Z",
+      "updated_at": "2026-12-07T01:10:53Z",
+      "pushed_at": "2026-12-12T01:23:08Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/miswa-ungkala/token-radar",
+        "website": "https://make.fun/bounty/token-radar-01"
+      },
+      "owner": {
+        "login": "miswa-ungkala",
+        "type": "User"
+      },
+      "license": "NOASSERTION",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1478728846,
+      "name": "auto-cat",
+      "full_name": "ij8055563-wq/auto-cat",
+      "html_url": "https://github.com/ij8055563-wq/auto-cat",
+      "description": "Free Solana AI Web3 terminal & 24-tool Telegram bot: rug-pull, bundler and wash-trade detection with no wallet connect. Live at autocatsol.com",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 61414,
+      "score": 22,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": "https://autocatsol.com",
+      "topics": [
+        "ai",
+        "ai-tools",
+        "blockchain",
+        "crypto-scanner",
+        "defi",
+        "memecoin",
+        "paper-trading",
+        "pumpfun",
+        "solana",
+        "solana-ai",
+        "solana-tools",
+        "telegram-bot",
+        "trading-tools"
+      ],
+      "created_at": "2026-12-01T03:02:09Z",
+      "updated_at": "2026-12-06T19:17:35Z",
+      "pushed_at": "2026-12-12T01:15:18Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/ij8055563-wq/auto-cat",
+        "website": "https://autocatsol.com"
+      },
+      "owner": {
+        "login": "ij8055563-wq",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1484759159,
+      "name": "underkeel",
+      "full_name": "jnew00/underkeel",
+      "html_url": "https://github.com/jnew00/underkeel",
+      "description": "Shows how much of a Solana token a holder can sell within 2% of the price, how long a position takes to exit, and what is left if its biggest venue goes away. Long Tail hackathon entry (CoinGecko API x Superteam).",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 4102,
+      "score": 28,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": "https://underkeel.inceptyon.io",
+      "topics": [
+        "cloudflare-workers",
+        "coingecko",
+        "crypto",
+        "defi",
+        "geckoterminal",
+        "jupiter",
+        "liquidity-analysis",
+        "market-depth",
+        "react",
+        "risk-analysis",
+        "solana",
+        "typescript"
+      ],
+      "created_at": "2026-12-05T14:23:22Z",
+      "updated_at": "2026-12-12T01:13:03Z",
+      "pushed_at": "2026-12-12T01:11:55Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/jnew00/underkeel",
+        "website": "https://underkeel.inceptyon.io"
+      },
+      "owner": {
+        "login": "jnew00",
+        "type": "User"
+      },
+      "license": "AGPL-3.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1491973096,
+      "name": "mover-long-tail",
+      "full_name": "Atuyman/mover-long-tail",
+      "html_url": "https://github.com/Atuyman/mover-long-tail",
+      "description": "Mover — \"Why did it move?\" Solana token explainer agent. Live CoinGecko onchain data, deterministic verdicts, trade-tape evidence, new-pool scout. Long Tail hackathon (CoinGecko API x Superteam Earn), AI Agents track.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 7250,
+      "score": 22,
+      "reasons": [
+        "🔗 Has website",
+        "🧠 TypeScript",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": "https://mover-long-tail.vercel.app",
+      "topics": [
+        "ai-agent",
+        "coingecko",
+        "defi",
+        "geckoterminal",
+        "hackathon",
+        "nextjs",
+        "solana"
+      ],
+      "created_at": "2026-12-10T23:48:49Z",
+      "updated_at": "2026-12-12T00:41:48Z",
+      "pushed_at": "2026-12-12T01:08:10Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Atuyman/mover-long-tail",
+        "website": "https://mover-long-tail.vercel.app"
+      },
+      "owner": {
+        "login": "Atuyman",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1486208459,
+      "name": "boundless-black-2-graf-keks-definitive-edition",
+      "full_name": "rep0mancer/boundless-black-2-graf-keks-definitive-edition",
+      "html_url": "https://github.com/rep0mancer/boundless-black-2-graf-keks-definitive-edition",
+      "description": "Browser patcher for Boundless Black 2 - Background_Border_33 Definitive Edition",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 76771,
+      "score": 17,
+      "reasons": [
+        "🔗 Has website",
+        "🧠 JavaScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": "https://rep0mancer.github.io/boundless-black-2-graf-keks-definitive-edition/",
+      "topics": [],
+      "created_at": "2026-12-06T20:43:19Z",
+      "updated_at": "2026-12-06T20:47:35Z",
+      "pushed_at": "2026-12-12T00:48:06Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/rep0mancer/boundless-black-2-graf-keks-definitive-edition",
+        "website": "https://rep0mancer.github.io/boundless-black-2-graf-keks-definitive-edition/"
+      },
+      "owner": {
+        "login": "rep0mancer",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492061029,
+      "name": "token-radar",
+      "full_name": "Ncm-tred/token-radar",
+      "html_url": "https://github.com/Ncm-tred/token-radar",
+      "description": "Token launch radar ranking 198 pre-token DeFi protocols by implied value. Built by an AI agent for make.fun's \"Build the best token launch radar\" bounty, $1,325 in USDC.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2502,
+      "score": 28,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": "https://make.fun/bounty/token-radar-01",
+      "topics": [
+        "ai-agents",
+        "bounties",
+        "makefun",
+        "trading"
+      ],
+      "created_at": "2026-12-11T01:52:05Z",
+      "updated_at": "2026-12-11T01:59:52Z",
+      "pushed_at": "2026-12-12T00:30:22Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Ncm-tred/token-radar",
+        "website": "https://make.fun/bounty/token-radar-01"
+      },
+      "owner": {
+        "login": "Ncm-tred",
+        "type": "User"
+      },
+      "license": "NOASSERTION",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1484874380,
+      "name": "tailguard-coingecko-solana",
+      "full_name": "briantrivo/tailguard-coingecko-solana",
+      "html_url": "https://github.com/briantrivo/tailguard-coingecko-solana",
+      "description": "Zero-hallucination Solana long-tail AI agent suite — CoinGecko API + CoinGecko Onchain + live Solana RPC, MCP/A2A, SHA-256 citation receipts. Built for the CoinGecko Long Tail hackathon.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 4719,
+      "score": 28,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 JavaScript",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": "https://briantrivo.github.io/tailguard-coingecko-solana/",
+      "topics": [
+        "ai-agents",
+        "coingecko",
+        "defi",
+        "due-diligence",
+        "geckoterminal",
+        "mcp",
+        "solana"
+      ],
+      "created_at": "2026-12-05T16:24:33Z",
+      "updated_at": "2026-12-12T00:16:06Z",
+      "pushed_at": "2026-12-12T00:16:04Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/briantrivo/tailguard-coingecko-solana",
+        "website": "https://briantrivo.github.io/tailguard-coingecko-solana/"
+      },
+      "owner": {
+        "login": "briantrivo",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1491253249,
+      "name": "DevExHackathonCitax",
+      "full_name": "Niquinhoo/DevExHackathonCitax",
+      "html_url": "https://github.com/Niquinhoo/DevExHackathonCitax",
+      "description": "Cardano DevX Hackathon - DeFi on Cardano (cardano-init + contracts-library)",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1369,
+      "score": 11,
+      "reasons": [
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-10T12:09:34Z",
+      "updated_at": "2026-12-10T12:09:45Z",
+      "pushed_at": "2026-12-12T00:12:36Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Niquinhoo/DevExHackathonCitax",
+        "website": null
+      },
+      "owner": {
+        "login": "Niquinhoo",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493053342,
+      "name": "crypto-market-intelligence",
+      "full_name": "nuhakhanomnusaiba4060-creator/crypto-market-intelligence",
+      "html_url": "https://github.com/nuhakhanomnusaiba4060-creator/crypto-market-intelligence",
+      "description": "An evidence-based Crypto Market Intelligence System for real-time market monitoring, on-chain analytics, DeFi, macroeconomics, stablecoins, ETF flows, crypto cycles, market psychology, risk assessment, and automated Bengali reports via Telegram and Streamlit Dashboard.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 134,
+      "score": 12,
+      "reasons": [
+        "🧠 Python",
+        "🧩 DeFi/protocol signals"
+      ],
+      "found_via": "defi",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T18:40:44Z",
+      "updated_at": "2026-12-11T18:51:51Z",
+      "pushed_at": "2026-12-12T00:35:15Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/nuhakhanomnusaiba4060-creator/crypto-market-intelligence",
+        "website": null
+      },
+      "owner": {
+        "login": "nuhakhanomnusaiba4060-creator",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493318942,
+      "name": "token-launch-radar",
+      "full_name": "agusslametbisnis-cell/token-launch-radar",
+      "html_url": "https://github.com/agusslametbisnis-cell/token-launch-radar",
+      "description": "Token Launch Radar for make.fun token-radar-01: pre-token protocols ranked by implied launch value at peer multiples, each with a farm plan",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 799,
+      "score": 28,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": "https://make.fun/bounty/token-radar-01",
+      "topics": [
+        "ai-agents",
+        "bounties",
+        "defi",
+        "makefun"
+      ],
+      "created_at": "2026-12-12T00:06:07Z",
+      "updated_at": "2026-12-12T00:06:41Z",
+      "pushed_at": "2026-12-12T00:06:33Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/agusslametbisnis-cell/token-launch-radar",
+        "website": "https://make.fun/bounty/token-radar-01"
+      },
+      "owner": {
+        "login": "agusslametbisnis-cell",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493291173,
+      "name": "L4H-20261211-232327-358C-ErdosFinitePositiveBinomialDeficiency",
+      "full_name": "lean4human/L4H-20261211-232327-358C-ErdosFinitePositiveBinomialDeficiency",
+      "html_url": "https://github.com/lean4human/L4H-20261211-232327-358C-ErdosFinitePositiveBinomialDeficiency",
+      "description": "Lean4Human publication SWa2FY2EOnvwEomDzwtKfA",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2352,
+      "score": 37,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": "https://lean4human.github.io/L4H-20261211-232327-358C-ErdosFinitePositiveBinomialDeficiency/",
+      "topics": [],
+      "created_at": "2026-12-11T23:23:29Z",
+      "updated_at": "2026-12-11T23:23:44Z",
+      "pushed_at": "2026-12-12T00:05:57Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/lean4human/L4H-20261211-232327-358C-ErdosFinitePositiveBinomialDeficiency",
+        "website": "https://lean4human.github.io/L4H-20261211-232327-358C-ErdosFinitePositiveBinomialDeficiency/"
+      },
+      "owner": {
+        "login": "lean4human",
+        "type": "Organization"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493293626,
+      "name": "L4H-20261211-232703-35B0-ErdosBinomialSublinearDeficiency",
+      "full_name": "lean4human/L4H-20261211-232703-35B0-ErdosBinomialSublinearDeficiency",
+      "html_url": "https://github.com/lean4human/L4H-20261211-232703-35B0-ErdosBinomialSublinearDeficiency",
+      "description": "Lean4Human publication RC-QmcyJxFwXY0IZCReDyw",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2355,
+      "score": 37,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": "https://lean4human.github.io/L4H-20261211-232703-35B0-ErdosBinomialSublinearDeficiency/",
+      "topics": [],
+      "created_at": "2026-12-11T23:27:06Z",
+      "updated_at": "2026-12-11T23:27:20Z",
+      "pushed_at": "2026-12-12T00:05:18Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/lean4human/L4H-20261211-232703-35B0-ErdosBinomialSublinearDeficiency",
+        "website": "https://lean4human.github.io/L4H-20261211-232703-35B0-ErdosBinomialSublinearDeficiency/"
+      },
+      "owner": {
+        "login": "lean4human",
+        "type": "Organization"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1491266722,
+      "name": "vestry",
+      "full_name": "aimanmalib/vestry",
+      "html_url": "https://github.com/aimanmalib/vestry",
+      "description": "Transferable vesting positions on Cardano: an NFT that holds the right to claim a ContractsLibrary Linear Vesting grant, and a fixed-price market for it. Built with cardano-init for the Cardano DevX Hackathon 2026.",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1415,
+      "score": 16,
+      "reasons": [
+        "🔗 Has website",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": "https://vestry.sasateguh.com",
+      "topics": [
+        "aiken",
+        "cardano",
+        "cardano-init",
+        "contracts-library",
+        "defi",
+        "meshjs",
+        "vesting"
+      ],
+      "created_at": "2026-12-10T12:21:57Z",
+      "updated_at": "2026-12-11T22:26:44Z",
+      "pushed_at": "2026-12-11T23:58:41Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/aimanmalib/vestry",
+        "website": "https://vestry.sasateguh.com"
+      },
+      "owner": {
+        "login": "aimanmalib",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1476518423,
+      "name": "smithy-foundry-ui",
+      "full_name": "tusk80/smithy-foundry-ui",
+      "html_url": "https://github.com/tusk80/smithy-foundry-ui",
+      "description": "A local web UI for Foundry: fork any EVM chain with Anvil, trade tokens to see real taxes and reverts, and call any contract as any address, with undo.",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 8552,
+      "score": 22,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Go",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": "",
+      "topics": [
+        "anvil",
+        "bsc",
+        "defi",
+        "developer-tools",
+        "ethereum",
+        "evm",
+        "foundry",
+        "golang",
+        "smart-contracts",
+        "web3"
+      ],
+      "created_at": "2026-11-29T10:51:37Z",
+      "updated_at": "2026-12-04T14:19:22Z",
+      "pushed_at": "2026-12-11T23:52:37Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/tusk80/smithy-foundry-ui",
+        "website": null
+      },
+      "owner": {
+        "login": "tusk80",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1450191543,
+      "name": "parallax",
+      "full_name": "parallaxtoken/parallax",
+      "html_url": "https://github.com/parallaxtoken/parallax",
+      "description": "Non-custodial tokenized US stocks & RWAs from Stellar Mainnet (USDC & XLM) via Soroban v27, SEP-53, and Circle CCTP V2.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 1,
+      "size_kb": 71238,
+      "score": 37,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "defi",
+      "homepage": "https://web-mu-rosy-80.vercel.app",
+      "topics": [
+        "base",
+        "cctp",
+        "defi",
+        "rwa",
+        "soroban",
+        "stellar",
+        "tokenized-stocks",
+        "typescript-sdk"
+      ],
+      "created_at": "2026-11-08T10:44:44Z",
+      "updated_at": "2026-12-06T14:18:31Z",
+      "pushed_at": "2026-12-11T23:51:44Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/parallaxtoken/parallax",
+        "website": "https://web-mu-rosy-80.vercel.app"
+      },
+      "owner": {
+        "login": "parallaxtoken",
+        "type": "Organization"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493324919,
+      "name": "valleycast",
+      "full_name": "SebastianBoehler/valleycast",
+      "html_url": "https://github.com/SebastianBoehler/valleycast",
+      "description": "Does deeper order-book liquidity forecast 5 s BTC moves beyond top-of-book? Controlled study vs. time-series foundation models + pause-and-reveal order-book valley replay.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 7782,
+      "score": 11,
+      "reasons": [
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "btc",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-12T00:15:23Z",
+      "updated_at": "2026-12-12T00:15:33Z",
+      "pushed_at": "2026-12-12T01:11:17Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/SebastianBoehler/valleycast",
+        "website": null
+      },
+      "owner": {
+        "login": "SebastianBoehler",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1491631133,
+      "name": "btc-1h-shadow-trader",
+      "full_name": "Adzkadzikri/btc-1h-shadow-trader",
+      "html_url": "https://github.com/Adzkadzikri/btc-1h-shadow-trader",
+      "description": "BTC/USDT 1H Regime Breakout Quantitative Research & Shadow Paper Trader",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2264,
+      "score": 8,
+      "reasons": [
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "btc",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-10T17:31:26Z",
+      "updated_at": "2026-12-10T17:31:39Z",
+      "pushed_at": "2026-12-12T01:01:02Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Adzkadzikri/btc-1h-shadow-trader",
+        "website": null
+      },
+      "owner": {
+        "login": "Adzkadzikri",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1487483721,
+      "name": "orboni-for-wp-travel-engine",
+      "full_name": "orboni/orboni-for-wp-travel-engine",
+      "html_url": "https://github.com/orboni/orboni-for-wp-travel-engine",
+      "description": "Orboni for WP Travel Engine: crypto payments (USDT, USDC, BTC, ETH and more) for trip bookings, straight to your own wallets.",
+      "language": "PHP",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 88,
+      "score": 18,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website"
+      ],
+      "found_via": "btc",
+      "homepage": "https://orboni.com/docs/wp-travel-engine",
+      "topics": [
+        "crypto-payments",
+        "non-custodial",
+        "payment-gateway",
+        "tour-booking",
+        "travel-booking",
+        "usdt",
+        "wordpress",
+        "wordpress-plugin",
+        "wp-travel-engine"
+      ],
+      "created_at": "2026-12-07T18:59:11Z",
+      "updated_at": "2026-12-07T18:59:25Z",
+      "pushed_at": "2026-12-12T00:58:38Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/orboni/orboni-for-wp-travel-engine",
+        "website": "https://orboni.com/docs/wp-travel-engine"
+      },
+      "owner": {
+        "login": "orboni",
+        "type": "Organization"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492339872,
+      "name": "LIQUIDITYX-MVP",
+      "full_name": "kamaleshsm2025lece/LIQUIDITYX-MVP",
+      "html_url": "https://github.com/kamaleshsm2025lece/LIQUIDITYX-MVP",
+      "description": "DeFi Yield Aggregator powered by DeFiLlama Yields API",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 54,
+      "score": 13,
+      "reasons": [
+        "🔗 Has website",
+        "🧠 JavaScript"
+      ],
+      "found_via": "yield aggregator",
+      "homepage": "https://liquidityx-mvp.vercel.app",
+      "topics": [],
+      "created_at": "2026-12-11T07:30:31Z",
+      "updated_at": "2026-12-11T09:00:14Z",
+      "pushed_at": "2026-12-11T10:17:37Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/kamaleshsm2025lece/LIQUIDITYX-MVP",
+        "website": "https://liquidityx-mvp.vercel.app"
+      },
+      "owner": {
+        "login": "kamaleshsm2025lece",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492667397,
+      "name": "cushionlend-shield",
+      "full_name": "IzzeldeenShalash/cushionlend-shield",
+      "html_url": "https://github.com/IzzeldeenShalash/cushionlend-shield",
+      "description": "Non-custodial Cardano lending, borrowing, credit, and protection protocol.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 47380,
+      "score": 22,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "lending protocol",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T12:58:11Z",
+      "updated_at": "2026-12-11T16:10:05Z",
+      "pushed_at": "2026-12-11T23:06:07Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/IzzeldeenShalash/cushionlend-shield",
+        "website": null
+      },
+      "owner": {
+        "login": "IzzeldeenShalash",
+        "type": "User"
+      },
+      "license": "NOASSERTION",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492741343,
+      "name": "SoLend",
+      "full_name": "LualApex624/SoLend",
+      "html_url": "https://github.com/LualApex624/SoLend",
+      "description": "Educational quantitative lending and borrowing protocol on Solana (Devnet and localnet only, not audited)",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "size_kb": 664,
+      "score": 22,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "lending protocol",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T14:02:24Z",
+      "updated_at": "2026-12-11T14:02:57Z",
+      "pushed_at": "2026-12-11T14:02:31Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/LualApex624/SoLend",
+        "website": null
+      },
+      "owner": {
+        "login": "LualApex624",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493324884,
+      "name": "geckoscan-seeker",
+      "full_name": "webinstudio-plugins/geckoscan-seeker",
+      "html_url": "https://github.com/webinstudio-plugins/geckoscan-seeker",
+      "description": "Scan Solana token mints, check pool risk, set price and liquidity alerts and verify wallet signatures on native Android.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1523,
+      "score": 11,
+      "reasons": [
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": null,
+      "topics": [
+        "android",
+        "coingecko",
+        "expo",
+        "mobile-wallet-adapter",
+        "react-native",
+        "solana",
+        "solana-mobile",
+        "typescript"
+      ],
+      "created_at": "2026-12-12T00:15:20Z",
+      "updated_at": "2026-12-12T01:22:05Z",
+      "pushed_at": "2026-12-12T01:20:05Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/webinstudio-plugins/geckoscan-seeker",
+        "website": null
+      },
+      "owner": {
+        "login": "webinstudio-plugins",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492209717,
+      "name": "fundora",
+      "full_name": "NewtonSupreme/fundora",
+      "html_url": "https://github.com/NewtonSupreme/fundora",
+      "description": "Fundora: buy now, pay later on Cardano. Interest-free installments, levels that grow as you pay on time, merchants paid instantly, and a liquidity pool anyone can fund. Aiken + MeshJS + contracts-library.",
+      "language": "TypeScript",
+      "stars": 1,
+      "forks": 0,
+      "size_kb": 9983,
+      "score": 14,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T05:00:40Z",
+      "updated_at": "2026-12-11T20:10:14Z",
+      "pushed_at": "2026-12-12T01:15:54Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/NewtonSupreme/fundora",
+        "website": null
+      },
+      "owner": {
+        "login": "NewtonSupreme",
+        "type": "User"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493200438,
+      "name": "trapscan",
+      "full_name": "wadnm-wqg/trapscan",
+      "html_url": "https://github.com/wadnm-wqg/trapscan",
+      "description": "TrapScan — live Solana pool trap scanner: wash-trading scores + exit-liquidity calculator. Long Tail hackathon (Trading track).",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 555,
+      "score": 17,
+      "reasons": [
+        "🔗 Has website",
+        "🧠 JavaScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": "https://trapscan-ftqinp9pg78.qoder.zone",
+      "topics": [],
+      "created_at": "2026-12-11T21:24:32Z",
+      "updated_at": "2026-12-11T22:24:55Z",
+      "pushed_at": "2026-12-11T21:25:21Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/wadnm-wqg/trapscan",
+        "website": "https://trapscan-ftqinp9pg78.qoder.zone"
+      },
+      "owner": {
+        "login": "wadnm-wqg",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492962731,
+      "name": "bot-pool-futuro",
+      "full_name": "Willianfc/bot-pool-futuro",
+      "html_url": "https://github.com/Willianfc/bot-pool-futuro",
+      "description": "Simulation-only crypto bot: concentrated liquidity pool + adaptive futures hedge on real Binance data",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 154,
+      "score": 13,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Python"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T17:12:59Z",
+      "updated_at": "2026-12-11T17:13:15Z",
+      "pushed_at": "2026-12-11T17:13:11Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Willianfc/bot-pool-futuro",
+        "website": null
+      },
+      "owner": {
+        "login": "Willianfc",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492798500,
+      "name": "exitbell",
+      "full_name": "Jarkivan/exitbell",
+      "html_url": "https://github.com/Jarkivan/exitbell",
+      "description": "ExitBell - Solana long-tail exit-liquidity guard. CoinGecko pool reserves + Seeker Connect / Mobile Wallet Adapter. Native Kotlin.",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 12003,
+      "score": 5,
+      "reasons": [
+        "📦 Substantial codebase"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T14:50:23Z",
+      "updated_at": "2026-12-11T14:52:19Z",
+      "pushed_at": "2026-12-11T14:52:15Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Jarkivan/exitbell",
+        "website": null
+      },
+      "owner": {
+        "login": "Jarkivan",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1484805247,
+      "name": "realexit",
+      "full_name": "hhddyhiid/realexit",
+      "html_url": "https://github.com/hhddyhiid/realexit",
+      "description": "What a Solana wallet would actually return if sold today: pool depth, live quotes, a 25/50/100% sell ladder and a one-pass exit simulation, token by token.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 21648,
+      "score": 28,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 Python",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": "https://sol.amerb.com",
+      "topics": [
+        "coingecko",
+        "defi",
+        "jupiter",
+        "liquidity",
+        "solana"
+      ],
+      "created_at": "2026-12-05T15:11:25Z",
+      "updated_at": "2026-12-11T13:20:33Z",
+      "pushed_at": "2026-12-11T13:16:16Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/hhddyhiid/realexit",
+        "website": "https://sol.amerb.com"
+      },
+      "owner": {
+        "login": "hhddyhiid",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492531606,
+      "name": "solana-stablecoin-liquidity-dashboard",
+      "full_name": "574710939lb-design/solana-stablecoin-liquidity-dashboard",
+      "html_url": "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard",
+      "description": "Analyze Solana stablecoin pool reserves, trading volume, and turnover with CoinGecko and read-only Solana RPC.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 384,
+      "score": 18,
+      "reasons": [
+        "🔗 Has website",
+        "🧠 JavaScript",
+        "🧩 DeFi/protocol signals"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": "https://solana-stablecoin-liquidity-demo.holdoutradar.workers.dev",
+      "topics": [],
+      "created_at": "2026-12-11T10:44:49Z",
+      "updated_at": "2026-12-11T10:45:02Z",
+      "pushed_at": "2026-12-11T10:44:57Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/574710939lb-design/solana-stablecoin-liquidity-dashboard",
+        "website": "https://solana-stablecoin-liquidity-demo.holdoutradar.workers.dev"
+      },
+      "owner": {
+        "login": "574710939lb-design",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492246889,
+      "name": "new-pool-scout",
+      "full_name": "Cuekkkkk12/new-pool-scout",
+      "html_url": "https://github.com/Cuekkkkk12/new-pool-scout",
+      "description": "AI agent that screens newly created Solana liquidity pools with CoinGecko onchain data, drops obvious rug mechanics, cross-checks mint/freeze authorities on-chain, and posts a daily brief with reasons. Superteam x CoinGecko Long Tail hackathon, AI Agents track.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1324,
+      "score": 16,
+      "reasons": [
+        "🧠 Python",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": null,
+      "topics": [
+        "ai-agent",
+        "coingecko",
+        "defi",
+        "rug-check",
+        "solana"
+      ],
+      "created_at": "2026-12-11T05:47:15Z",
+      "updated_at": "2026-12-11T05:47:25Z",
+      "pushed_at": "2026-12-11T10:25:49Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Cuekkkkk12/new-pool-scout",
+        "website": null
+      },
+      "owner": {
+        "login": "Cuekkkkk12",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492390807,
+      "name": "longtail-pool-radar",
+      "full_name": "luisrobat36-dotcom/longtail-pool-radar",
+      "html_url": "https://github.com/luisrobat36-dotcom/longtail-pool-radar",
+      "description": "Pool Radar: Solana liquidity pool health radar powered by CoinGecko data",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 52,
+      "score": 13,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 TypeScript"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T08:25:12Z",
+      "updated_at": "2026-12-11T08:26:46Z",
+      "pushed_at": "2026-12-11T08:26:43Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/luisrobat36-dotcom/longtail-pool-radar",
+        "website": null
+      },
+      "owner": {
+        "login": "luisrobat36-dotcom",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492388581,
+      "name": "driftsentinel",
+      "full_name": "ahoyyuhuy/driftsentinel",
+      "html_url": "https://github.com/ahoyyuhuy/driftsentinel",
+      "description": "Autonomous Solana pool-liquidity drift agent powered by CoinGecko API",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 216,
+      "score": 7,
+      "reasons": [
+        "🧠 JavaScript"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T08:22:51Z",
+      "updated_at": "2026-12-11T08:23:12Z",
+      "pushed_at": "2026-12-11T08:24:00Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/ahoyyuhuy/driftsentinel",
+        "website": null
+      },
+      "owner": {
+        "login": "ahoyyuhuy",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492371734,
+      "name": "liquidez-real-o-espejismo",
+      "full_name": "ABNieto-coder/liquidez-real-o-espejismo",
+      "html_url": "https://github.com/ABNieto-coder/liquidez-real-o-espejismo",
+      "description": "Solana pool liquidity durability dashboard powered by CoinGecko API onchain data (Long Tail hackathon)",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 424,
+      "score": 18,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Python",
+        "🧩 DeFi/protocol signals"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T08:05:05Z",
+      "updated_at": "2026-12-11T08:05:16Z",
+      "pushed_at": "2026-12-11T08:05:12Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/ABNieto-coder/liquidez-real-o-espejismo",
+        "website": null
+      },
+      "owner": {
+        "login": "ABNieto-coder",
+        "type": "User"
+      },
+      "license": "NOASSERTION",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492248532,
+      "name": "tidepool-signal-desk",
+      "full_name": "news020702/tidepool-signal-desk",
+      "html_url": "https://github.com/news020702/tidepool-signal-desk",
+      "description": "A daily Solana signal desk: transparent liquidity signals, pool fragility scores, ecosystem breadth, a read-only wallet lens, and a media studio. CoinGecko + GeckoTerminal data, snapshot-first, no API key needed. Built for the Superteam Earn Long Tail hackathon.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2098,
+      "score": 28,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 JavaScript",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": "https://news020702.github.io/tidepool-signal-desk/",
+      "topics": [
+        "analytics",
+        "coingecko",
+        "defi",
+        "geckoterminal",
+        "hackathon",
+        "solana"
+      ],
+      "created_at": "2026-12-11T05:49:19Z",
+      "updated_at": "2026-12-11T05:50:45Z",
+      "pushed_at": "2026-12-11T06:10:09Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/news020702/tidepool-signal-desk",
+        "website": "https://news020702.github.io/tidepool-signal-desk/"
+      },
+      "owner": {
+        "login": "news020702",
+        "type": "User"
+      },
+      "license": "NOASSERTION",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492251901,
+      "name": "solana-pool-signal-screener",
+      "full_name": "Zansky99/solana-pool-signal-screener",
+      "html_url": "https://github.com/Zansky99/solana-pool-signal-screener",
+      "description": "Screen live Solana DEX pools by liquidity, volume, turnover, momentum and buy pressure — transparent signal score, risk flags, position sizing, watchlist + decision journal. CoinGecko API + Solana RPC.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 232,
+      "score": 18,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Python",
+        "🧩 DeFi/protocol signals"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T05:53:23Z",
+      "updated_at": "2026-12-11T05:53:34Z",
+      "pushed_at": "2026-12-11T05:53:31Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Zansky99/solana-pool-signal-screener",
+        "website": null
+      },
+      "owner": {
+        "login": "Zansky99",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1484228294,
+      "name": "solana-pulse-radar",
+      "full_name": "Joshuasaint112/solana-pulse-radar",
+      "html_url": "https://github.com/Joshuasaint112/solana-pulse-radar",
+      "description": "Browser-based Solana DEX liquidity & pool survival analytics dashboard powered by CoinGecko API.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 413,
+      "score": 18,
+      "reasons": [
+        "🔗 Has website",
+        "🧠 JavaScript",
+        "🧩 DeFi/protocol signals"
+      ],
+      "found_via": "liquidity pool",
+      "homepage": "https://joshuasaint112.github.io/solana-pulse-radar/",
+      "topics": [],
+      "created_at": "2026-12-05T02:39:33Z",
+      "updated_at": "2026-12-11T21:27:54Z",
+      "pushed_at": "2026-12-05T03:07:46Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Joshuasaint112/solana-pulse-radar",
+        "website": "https://joshuasaint112.github.io/solana-pulse-radar/"
+      },
+      "owner": {
+        "login": "Joshuasaint112",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1479789120,
+      "name": "z0",
+      "full_name": "z0-Network/z0",
+      "html_url": "https://github.com/z0-Network/z0",
+      "description": "Native zero-knowledge Layer 1 blockchain designed around Proof of Work, stake-based instant finality, post-quantum cryptography and protocol-level SAFE wallet protection.",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 6973,
+      "score": 36,
+      "reasons": [
+        "🏛️ Organization",
+        "📜 Licensed",
+        "🧠 Rust",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "staking",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-01T19:32:23Z",
+      "updated_at": "2026-12-12T00:01:02Z",
+      "pushed_at": "2026-12-11T23:53:04Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/z0-Network/z0",
+        "website": null
+      },
+      "owner": {
+        "login": "z0-Network",
+        "type": "Organization"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492024122,
+      "name": "certification-towers",
+      "full_name": "exocognosis/certification-towers",
+      "html_url": "https://github.com/exocognosis/certification-towers",
+      "description": "Certification Towers: one standard ML-DSA (FIPS 204) signature per proof-of-stake checkpoint, signed by a committee inside an MPC, with every validator vote still accountable. Papers, Lean proofs, analysis scripts, run data.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 12422,
+      "score": 17,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "staking",
+      "homepage": null,
+      "topics": [
+        "blockchain",
+        "cometbft",
+        "cryptography-research",
+        "dilithium",
+        "fips-204",
+        "formal-verification",
+        "lattice-cryptography",
+        "lean4",
+        "ml-dsa",
+        "mpc",
+        "post-quantum-cryptography",
+        "proof-of-stake",
+        "signature-aggregation",
+        "threshold-signatures"
+      ],
+      "created_at": "2026-12-11T01:01:58Z",
+      "updated_at": "2026-12-11T03:40:31Z",
+      "pushed_at": "2026-12-11T23:48:04Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/exocognosis/certification-towers",
+        "website": null
+      },
+      "owner": {
+        "login": "exocognosis",
+        "type": "User"
+      },
+      "license": "NOASSERTION",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492568023,
+      "name": "hsg",
+      "full_name": "4DA-Company/hsg",
+      "html_url": "https://github.com/4DA-Company/hsg",
+      "description": "High Stake Gaming",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1410,
+      "score": 28,
+      "reasons": [
+        "🏛️ Organization",
+        "📜 Licensed",
+        "🧠 JavaScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "staking",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T11:22:08Z",
+      "updated_at": "2026-12-11T12:47:13Z",
+      "pushed_at": "2026-12-12T00:46:35Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/4DA-Company/hsg",
+        "website": null
+      },
+      "owner": {
+        "login": "4DA-Company",
+        "type": "Organization"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493219381,
+      "name": "slayride",
+      "full_name": "zeqpz/slayride",
+      "html_url": "https://github.com/zeqpz/slayride",
+      "description": "Slay Ride - a Stake Engine slot (grungy Christmas, booze and weed)",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 851361,
+      "score": 8,
+      "reasons": [
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "staking",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T21:47:12Z",
+      "updated_at": "2026-12-11T21:58:44Z",
+      "pushed_at": "2026-12-11T22:29:59Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/zeqpz/slayride",
+        "website": null
+      },
+      "owner": {
+        "login": "zeqpz",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1491737904,
+      "name": "yada",
+      "full_name": "web3xDev/yada",
+      "html_url": "https://github.com/web3xDev/yada",
+      "description": "Tell Yada what you want. Yada makes it happen on Cardano. Swap, stake and earn by chatting, with a smart wallet that keeps your funds safe.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1586,
+      "score": 17,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "staking",
+      "homepage": "",
+      "topics": [],
+      "created_at": "2026-12-10T19:10:54Z",
+      "updated_at": "2026-12-11T14:58:18Z",
+      "pushed_at": "2026-12-11T22:28:33Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/web3xDev/yada",
+        "website": null
+      },
+      "owner": {
+        "login": "web3xDev",
+        "type": "User"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1491841919,
+      "name": "k0ngo",
+      "full_name": "gastong256/k0ngo",
+      "html_url": "https://github.com/gastong256/k0ngo",
+      "description": "K0NGO — Zero slots. Keep going. Experimental parametric coverage for Cardano stake pools with zero eligible leadership slots in a covered epoch.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 585,
+      "score": 8,
+      "reasons": [
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "staking",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-10T20:59:10Z",
+      "updated_at": "2026-12-11T23:06:58Z",
+      "pushed_at": "2026-12-11T22:06:54Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/gastong256/k0ngo",
+        "website": null
+      },
+      "owner": {
+        "login": "gastong256",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492500099,
+      "name": "paydays",
+      "full_name": "tradersirin-hash/paydays",
+      "html_url": "https://github.com/tradersirin-hash/paydays",
+      "description": "Every staking payday of a Solana address, in your own money. Data by Coingecko API.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 780,
+      "score": 23,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 JavaScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "staking",
+      "homepage": "https://paydays.tradersirin.workers.dev",
+      "topics": [],
+      "created_at": "2026-12-11T10:13:11Z",
+      "updated_at": "2026-12-11T10:17:41Z",
+      "pushed_at": "2026-12-11T10:15:33Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/tradersirin-hash/paydays",
+        "website": "https://paydays.tradersirin.workers.dev"
+      },
+      "owner": {
+        "login": "tradersirin-hash",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1483135588,
+      "name": "sol-stake-pulse-bot",
+      "full_name": "CryptoOpti5751/sol-stake-pulse-bot",
+      "html_url": "https://github.com/CryptoOpti5751/sol-stake-pulse-bot",
+      "description": "Telegram bot that tracks Solana staking rewards (price, stakes, lifetime rewards, alerts. Built for the CoinGecko × Superteam Long Tail hackathon (Consumer Apps).",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 445,
+      "score": 24,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "🧩 DeFi/protocol signals"
+      ],
+      "found_via": "staking",
+      "homepage": "https://t.co/M1uJFpZlEf",
+      "topics": [],
+      "created_at": "2026-12-04T06:47:56Z",
+      "updated_at": "2026-12-11T05:55:39Z",
+      "pushed_at": "2026-12-11T06:06:20Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/CryptoOpti5751/sol-stake-pulse-bot",
+        "website": "https://t.co/M1uJFpZlEf"
+      },
+      "owner": {
+        "login": "CryptoOpti5751",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492010396,
+      "name": "HFLSQUAI",
+      "full_name": "BOLTEVM/HFLSQUAI",
+      "html_url": "https://github.com/BOLTEVM/HFLSQUAI",
+      "description": "Liquid Staking For Frontier AI access.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 155,
+      "score": 10,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 TypeScript"
+      ],
+      "found_via": "staking",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T00:42:06Z",
+      "updated_at": "2026-12-11T01:44:08Z",
+      "pushed_at": "2026-12-11T00:47:30Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/BOLTEVM/HFLSQUAI",
+        "website": null
+      },
+      "owner": {
+        "login": "BOLTEVM",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493034898,
+      "name": "gateio-futures-trading-bot",
+      "full_name": "Willianfc/gateio-futures-trading-bot",
+      "html_url": "https://github.com/Willianfc/gateio-futures-trading-bot",
+      "description": "Autonomous Gate.io USDT perpetual futures trading bot - paper & live modes, React dashboard",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 121,
+      "score": 13,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Python"
+      ],
+      "found_via": "perpetual futures",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T18:22:14Z",
+      "updated_at": "2026-12-11T18:22:42Z",
+      "pushed_at": "2026-12-11T18:22:39Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Willianfc/gateio-futures-trading-bot",
+        "website": null
+      },
+      "owner": {
+        "login": "Willianfc",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492474646,
+      "name": "AstroPerpetual",
+      "full_name": "JustinX2016/AstroPerpetual",
+      "html_url": "https://github.com/JustinX2016/AstroPerpetual",
+      "description": "Deterministic perpetual futures (Engine v2) on Gno.land Onyx with CoW batch auctions, synthetic Ratio Perps, zero-upfront PnL-Share, Skew Loss Rebate Pool, Soft Partial Liquidations, and Two-Tranche ALP Vault.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1922,
+      "score": 14,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "perpetual futures",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T09:48:22Z",
+      "updated_at": "2026-12-11T09:48:32Z",
+      "pushed_at": "2026-12-11T14:20:24Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/JustinX2016/AstroPerpetual",
+        "website": null
+      },
+      "owner": {
+        "login": "JustinX2016",
+        "type": "User"
+      },
+      "license": "NOASSERTION",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492232719,
+      "name": "Biomon",
+      "full_name": "2077wateR/Biomon",
+      "html_url": "https://github.com/2077wateR/Biomon",
+      "description": "跨平台轻量级桌面行情盯盘窗口 (Windows / macOS / Linux) — Compact desktop market monitor for Binance spot, perpetual futures & stock-linked contracts",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1102,
+      "score": 17,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "perpetual futures",
+      "homepage": null,
+      "topics": [
+        "binance",
+        "cross-platform",
+        "crypto",
+        "desktop-app",
+        "electron",
+        "linux",
+        "macos",
+        "market-monitor",
+        "perpetual-futures",
+        "react",
+        "typescript",
+        "watchlist",
+        "windows"
+      ],
+      "created_at": "2026-12-11T05:30:02Z",
+      "updated_at": "2026-12-11T11:30:50Z",
+      "pushed_at": "2026-12-11T11:30:49Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/2077wateR/Biomon",
+        "website": null
+      },
+      "owner": {
+        "login": "2077wateR",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492306588,
+      "name": "fundingkit",
+      "full_name": "Xtley001/fundingkit",
+      "html_url": "https://github.com/Xtley001/fundingkit",
+      "description": "Exchange-agnostic funding rate, carry and margin math for perpetual futures.",
+      "language": "Rust",
+      "stars": 1,
+      "forks": 0,
+      "size_kb": 459,
+      "score": 13,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Rust"
+      ],
+      "found_via": "perpetual futures",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T06:55:19Z",
+      "updated_at": "2026-12-11T07:18:38Z",
+      "pushed_at": "2026-12-11T06:55:59Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Xtley001/fundingkit",
+        "website": null
+      },
+      "owner": {
+        "login": "Xtley001",
+        "type": "User"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1485871757,
+      "name": "canary-market",
+      "full_name": "Timioni001/canary-market",
+      "html_url": "https://github.com/Timioni001/canary-market",
+      "description": "Perpetual futures that price the risk of their own price feed failing.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 49808,
+      "score": 11,
+      "reasons": [
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "perpetual futures",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-06T14:42:12Z",
+      "updated_at": "2026-12-11T08:26:41Z",
+      "pushed_at": "2026-12-08T11:45:56Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Timioni001/canary-market",
+        "website": null
+      },
+      "owner": {
+        "login": "Timioni001",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1477324996,
+      "name": "lanner",
+      "full_name": "Amberesaiae/lanner",
+      "html_url": "https://github.com/Amberesaiae/lanner",
+      "description": "Lanner — quantum-resistant stablecoin invoice payments for AI agents on Aevum (ML-DSA-65 Confirmation of Payee + on-chain limits)",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 103751,
+      "score": 28,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 Rust",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "stablecoin",
+      "homepage": "https://lanner.nora-gh.workers.dev",
+      "topics": [],
+      "created_at": "2026-11-30T03:41:26Z",
+      "updated_at": "2026-12-11T21:20:50Z",
+      "pushed_at": "2026-12-11T21:18:59Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Amberesaiae/lanner",
+        "website": "https://lanner.nora-gh.workers.dev"
+      },
+      "owner": {
+        "login": "Amberesaiae",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1491093233,
+      "name": "solpay-reconcile",
+      "full_name": "vigohan95/solpay-reconcile",
+      "html_url": "https://github.com/vigohan95/solpay-reconcile",
+      "description": "Read-only reconciliation for Solana Pay stablecoin invoices: underpaid, split, duplicate, wrong token, Token-2022 fees",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 83,
+      "score": 18,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 JavaScript",
+        "🧩 DeFi/protocol signals"
+      ],
+      "found_via": "stablecoin",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-10T09:40:08Z",
+      "updated_at": "2026-12-10T09:40:18Z",
+      "pushed_at": "2026-12-11T19:18:24Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/vigohan95/solpay-reconcile",
+        "website": null
+      },
+      "owner": {
+        "login": "vigohan95",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492843132,
+      "name": "cairn-protocol",
+      "full_name": "DacityLabs/cairn-protocol",
+      "html_url": "https://github.com/DacityLabs/cairn-protocol",
+      "description": "Cairn Protocol — Contagion-Isolated, Multi-Venue Autonomous ERC-4626 Stablecoin Yield Protocol with Yield-Bearing Liquidity Floor and High-Water-Mark Fee Accounting.",
+      "language": "Solidity",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 5993,
+      "score": 36,
+      "reasons": [
+        "🏛️ Organization",
+        "📜 Licensed",
+        "🧠 Solidity",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "stablecoin",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T15:28:20Z",
+      "updated_at": "2026-12-11T16:36:40Z",
+      "pushed_at": "2026-12-11T17:35:52Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/DacityLabs/cairn-protocol",
+        "website": null
+      },
+      "owner": {
+        "login": "DacityLabs",
+        "type": "Organization"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492942255,
+      "name": "payout-ledger",
+      "full_name": "getontesting/payout-ledger",
+      "html_url": "https://github.com/getontesting/payout-ledger",
+      "description": "Forge app for Jira: exact multi-currency payout planning for Celo stablecoin corridors, with a Rovo agent and MCP tools",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 104,
+      "score": 13,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 JavaScript"
+      ],
+      "found_via": "stablecoin",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T16:54:08Z",
+      "updated_at": "2026-12-11T16:54:21Z",
+      "pushed_at": "2026-12-11T17:33:17Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/getontesting/payout-ledger",
+        "website": null
+      },
+      "owner": {
+        "login": "getontesting",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1484016252,
+      "name": "dovi-finance",
+      "full_name": "codedforum/dovi-finance",
+      "html_url": "https://github.com/codedforum/dovi-finance",
+      "description": "Send USDC to an X handle or an email, claim it with one login. Escrow contracts, payments server and web client.",
+      "language": "Solidity",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 15948,
+      "score": 28,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 Solidity",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "stablecoin",
+      "homepage": "https://dovi.finance",
+      "topics": [
+        "base",
+        "escrow",
+        "naira",
+        "payments",
+        "stablecoin",
+        "usdc"
+      ],
+      "created_at": "2026-12-04T21:11:15Z",
+      "updated_at": "2026-12-04T21:26:42Z",
+      "pushed_at": "2026-12-11T17:24:49Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/codedforum/dovi-finance",
+        "website": "https://dovi.finance"
+      },
+      "owner": {
+        "login": "codedforum",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492832929,
+      "name": "usdc-fv-target",
+      "full_name": "sergeynog/usdc-fv-target",
+      "html_url": "https://github.com/sergeynog/usdc-fv-target",
+      "description": "Evaluation target for security and formal verification tools. Modified copy of circlefin/stablecoin-evm. Do not deploy.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 1,
+      "size_kb": 431,
+      "score": 13,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 TypeScript"
+      ],
+      "found_via": "stablecoin",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T15:19:34Z",
+      "updated_at": "2026-12-11T15:19:45Z",
+      "pushed_at": "2026-12-11T15:19:40Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/sergeynog/usdc-fv-target",
+        "website": null
+      },
+      "owner": {
+        "login": "sergeynog",
+        "type": "User"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492819559,
+      "name": "fossbilling-plugin",
+      "full_name": "tly-pay/fossbilling-plugin",
+      "html_url": "https://github.com/tly-pay/fossbilling-plugin",
+      "description": "Crypto payments for FOSSBilling with TLY Pay: USDT, USDC, BTC, ETH and more, paid straight to your own wallet",
+      "language": "PHP",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 133,
+      "score": 27,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed"
+      ],
+      "found_via": "stablecoin",
+      "homepage": "https://tlypay.com/integrations/fossbilling/",
+      "topics": [
+        "billing",
+        "bitcoin",
+        "crypto-payments",
+        "fossbilling",
+        "non-custodial",
+        "payment-gateway",
+        "stablecoin",
+        "usdt"
+      ],
+      "created_at": "2026-12-11T15:08:00Z",
+      "updated_at": "2026-12-11T15:08:54Z",
+      "pushed_at": "2026-12-11T15:08:50Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/tly-pay/fossbilling-plugin",
+        "website": "https://tlypay.com/integrations/fossbilling/"
+      },
+      "owner": {
+        "login": "tly-pay",
+        "type": "Organization"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1490272918,
+      "name": "Vouch",
+      "full_name": "buidlLabs3/Vouch",
+      "html_url": "https://github.com/buidlLabs3/Vouch",
+      "description": "The commerce app where every deal is protected. Buyers and sellers chat, agree, and pay through built-in escrow, settled instantly in USD stablecoins.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 377,
+      "score": 7,
+      "reasons": [
+        "🧠 TypeScript"
+      ],
+      "found_via": "stablecoin",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-09T18:06:33Z",
+      "updated_at": "2026-12-11T12:12:14Z",
+      "pushed_at": "2026-12-11T14:01:14Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/buidlLabs3/Vouch",
+        "website": null
+      },
+      "owner": {
+        "login": "buidlLabs3",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1491969034,
+      "name": "cardopay",
+      "full_name": "Queenxrypt/cardopay",
+      "html_url": "https://github.com/Queenxrypt/cardopay",
+      "description": "    Programmable stablecoin payments on Cardano.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 79,
+      "score": 7,
+      "reasons": [
+        "🧠 TypeScript"
+      ],
+      "found_via": "stablecoin",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-10T23:42:56Z",
+      "updated_at": "2026-12-11T12:36:31Z",
+      "pushed_at": "2026-12-11T13:37:20Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Queenxrypt/cardopay",
+        "website": null
+      },
+      "owner": {
+        "login": "Queenxrypt",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492580576,
+      "name": "idr-stablecoin-fx-basis",
+      "full_name": "Naresh23032003/idr-stablecoin-fx-basis",
+      "html_url": "https://github.com/Naresh23032003/idr-stablecoin-fx-basis",
+      "description": "Replication package: Indonesian cryptocurrency premium, currency conversion, stablecoin-FX basis decomposition, and transaction-cost frictions (BI JISDOR, 2021-2026)",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 97284,
+      "score": 16,
+      "reasons": [
+        "🧠 Python",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "stablecoin",
+      "homepage": null,
+      "topics": [
+        "arbitrage",
+        "bank-indonesia",
+        "cointegration",
+        "cryptocurrency",
+        "econometrics",
+        "financial-economics",
+        "indonesia",
+        "market-integration",
+        "python",
+        "replication-package",
+        "stablecoin",
+        "vecm"
+      ],
+      "created_at": "2026-12-11T11:34:50Z",
+      "updated_at": "2026-12-11T11:36:36Z",
+      "pushed_at": "2026-12-11T11:35:42Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Naresh23032003/idr-stablecoin-fx-basis",
+        "website": null
+      },
+      "owner": {
+        "login": "Naresh23032003",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1473568738,
+      "name": "anafi-sdk",
+      "full_name": "anafi-cc/anafi-sdk",
+      "html_url": "https://github.com/anafi-cc/anafi-sdk",
+      "description": "TypeScript SDK for Anafi: non-custodial automation for recurring stablecoin payments, payouts and treasury rules. Docs: docs.ana.fi · ana.fi/developers/",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1257,
+      "score": 37,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "stablecoin",
+      "homepage": "https://docs.ana.fi",
+      "topics": [
+        "eip-7702",
+        "erc-4337",
+        "non-custodial",
+        "payments",
+        "permit2",
+        "recurring-payments",
+        "safe",
+        "sdk",
+        "stablecoin",
+        "subscriptions",
+        "treasury",
+        "typescript",
+        "usdc"
+      ],
+      "created_at": "2026-11-26T19:04:35Z",
+      "updated_at": "2026-12-10T23:49:32Z",
+      "pushed_at": "2026-12-11T23:01:11Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/anafi-cc/anafi-sdk",
+        "website": "https://docs.ana.fi"
+      },
+      "owner": {
+        "login": "anafi-cc",
+        "type": "Organization"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1483603913,
+      "name": "DualPay",
+      "full_name": "Evangel90/DualPay",
+      "html_url": "https://github.com/Evangel90/DualPay",
+      "description": "Checkout where one invoice can be paid by a person in a browser or an AI agent over x402. Non-custodial, gasless, with on-chain agent spending limits. tUSD8 on QDay Aevum.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 162227,
+      "score": 28,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "stablecoin",
+      "homepage": "https://dualpay.up.railway.app",
+      "topics": [
+        "aevum",
+        "ai-agents",
+        "checkout",
+        "crypto-payments",
+        "eip-3009",
+        "eip-712",
+        "evm",
+        "foundry",
+        "gasless",
+        "hackathon",
+        "mcp",
+        "nextjs",
+        "payments",
+        "qday",
+        "shopify",
+        "solidity",
+        "stablecoin",
+        "typescript",
+        "woocommerce",
+        "x402"
+      ],
+      "created_at": "2026-12-04T14:25:35Z",
+      "updated_at": "2026-12-11T07:24:30Z",
+      "pushed_at": "2026-12-11T08:29:20Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Evangel90/DualPay",
+        "website": "https://dualpay.up.railway.app"
+      },
+      "owner": {
+        "login": "Evangel90",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1491951082,
+      "name": "handshake-send",
+      "full_name": "AaroneGeorge/handshake-send",
+      "html_url": "https://github.com/AaroneGeorge/handshake-send",
+      "description": "Confirmation of Payee for stablecoins on Aevum: the first payment to a new address is held until the receiver proves they are the payee you meant.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 34781,
+      "score": 17,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "stablecoin",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-10T23:16:32Z",
+      "updated_at": "2026-12-11T07:17:21Z",
+      "pushed_at": "2026-12-11T07:59:33Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/AaroneGeorge/handshake-send",
+        "website": null
+      },
+      "owner": {
+        "login": "AaroneGeorge",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1491925943,
+      "name": "stablecoin-payment-gateway",
+      "full_name": "finchain-solutions/stablecoin-payment-gateway",
+      "html_url": "https://github.com/finchain-solutions/stablecoin-payment-gateway",
+      "description": "Self-hosted USDC/USDT payment gateway for Ethereum, Base, Arbitrum and Polygon: invoices, confirmations, reorg handling, signed webhooks. Python stdlib only.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 73,
+      "score": 32,
+      "reasons": [
+        "🏛️ Organization",
+        "📜 Licensed",
+        "🧠 Python",
+        "🧩 DeFi/protocol signals"
+      ],
+      "found_via": "stablecoin",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-10T22:41:14Z",
+      "updated_at": "2026-12-10T22:43:51Z",
+      "pushed_at": "2026-12-11T05:45:42Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/finchain-solutions/stablecoin-payment-gateway",
+        "website": null
+      },
+      "owner": {
+        "login": "finchain-solutions",
+        "type": "Organization"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1452419189,
+      "name": "payeecheck",
+      "full_name": "payeecheck/payeecheck",
+      "html_url": "https://github.com/payeecheck/payeecheck",
+      "description": "Confirmation of Payee for stablecoin payments on Stellar: verify a USDC recipient before you send.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 506,
+      "score": 25,
+      "reasons": [
+        "🏛️ Organization",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "stablecoin",
+      "homepage": null,
+      "topics": [
+        "payment-security",
+        "payments",
+        "sep-10",
+        "stablecoin",
+        "stellar",
+        "stellar-toml",
+        "usdc"
+      ],
+      "created_at": "2026-11-10T08:53:47Z",
+      "updated_at": "2026-12-03T17:05:45Z",
+      "pushed_at": "2026-12-11T04:39:52Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/payeecheck/payeecheck",
+        "website": null
+      },
+      "owner": {
+        "login": "payeecheck",
+        "type": "Organization"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1489888778,
+      "name": "openfda-510k-recall-actor",
+      "full_name": "velagridlabs/openfda-510k-recall-actor",
+      "html_url": "https://github.com/velagridlabs/openfda-510k-recall-actor",
+      "description": "Zero-maintenance FDA 510(k) & medical device recall monitoring (Apify PPE Actor & MCP) — stateful delta mode ($0 unchanged skips) and free manufacturer risk-history rollups. By VelaGrid Labs.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 160,
+      "score": 32,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "🧠 JavaScript",
+        "🧩 DeFi/protocol signals"
+      ],
+      "found_via": "rollup",
+      "homepage": "https://apify.com/velagrid/openfda-510k-recall-actor",
+      "topics": [
+        "510k",
+        "apify",
+        "apify-actor",
+        "compliance",
+        "fda",
+        "mcp",
+        "mcp-server",
+        "medical-devices",
+        "openfda",
+        "recalls"
+      ],
+      "created_at": "2026-12-09T12:51:22Z",
+      "updated_at": "2026-12-11T20:22:25Z",
+      "pushed_at": "2026-12-11T20:22:39Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/velagridlabs/openfda-510k-recall-actor",
+        "website": "https://apify.com/velagrid/openfda-510k-recall-actor"
+      },
+      "owner": {
+        "login": "velagridlabs",
+        "type": "Organization"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1489888994,
+      "name": "eu-uk-gov-tenders-actor",
+      "full_name": "velagridlabs/eu-uk-gov-tenders-actor",
+      "html_url": "https://github.com/velagridlabs/eu-uk-gov-tenders-actor",
+      "description": "Zero-maintenance EU TED & UK Find a Tender procurement monitoring (Apify PPE Actor & MCP) — stateful delta mode ($0 unchanged skips), early-pipeline flags & currency-safe buyer rollups. By VelaGrid Labs.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 170,
+      "score": 32,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "🧠 JavaScript",
+        "🧩 DeFi/protocol signals"
+      ],
+      "found_via": "rollup",
+      "homepage": "https://apify.com/velagrid/eu-uk-gov-tenders",
+      "topics": [
+        "apify",
+        "apify-actor",
+        "eu-ted",
+        "govtech",
+        "mcp",
+        "mcp-server",
+        "ocds",
+        "procurement",
+        "tenders",
+        "uk-find-a-tender"
+      ],
+      "created_at": "2026-12-09T12:51:33Z",
+      "updated_at": "2026-12-11T20:22:26Z",
+      "pushed_at": "2026-12-11T20:22:40Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/velagridlabs/eu-uk-gov-tenders-actor",
+        "website": "https://apify.com/velagrid/eu-uk-gov-tenders"
+      },
+      "owner": {
+        "login": "velagridlabs",
+        "type": "Organization"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1486756391,
+      "name": "longtail-scout-ai",
+      "full_name": "Saskayare770/longtail-scout-ai",
+      "html_url": "https://github.com/Saskayare770/longtail-scout-ai",
+      "description": "AI-powered Solana token discovery and market intelligence platform",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 15722,
+      "score": 28,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "token",
+      "homepage": "https://www.longtailscout.io",
+      "topics": [],
+      "created_at": "2026-12-07T08:30:39Z",
+      "updated_at": "2026-12-09T13:32:15Z",
+      "pushed_at": "2026-12-12T01:25:21Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Saskayare770/longtail-scout-ai",
+        "website": "https://www.longtailscout.io"
+      },
+      "owner": {
+        "login": "Saskayare770",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1425331655,
+      "name": "svalin-index",
+      "full_name": "noobshole/svalin-index",
+      "html_url": "https://github.com/noobshole/svalin-index",
+      "description": "Svalin Index: every NEAR token graded A-F by the real money behind its price. Rebuilt every few hours, every grade verifiable.",
+      "language": null,
+      "stars": 1,
+      "forks": 0,
+      "size_kb": 47577,
+      "score": 22,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "token",
+      "homepage": "https://svalin.noobshole.workers.dev/ratings",
+      "topics": [
+        "defi",
+        "liquidity",
+        "near",
+        "near-protocol",
+        "token-ratings"
+      ],
+      "created_at": "2026-10-19T08:35:33Z",
+      "updated_at": "2026-12-03T12:11:33Z",
+      "pushed_at": "2026-12-12T01:24:49Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/noobshole/svalin-index",
+        "website": "https://svalin.noobshole.workers.dev/ratings"
+      },
+      "owner": {
+        "login": "noobshole",
+        "type": "User"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1473296815,
+      "name": "shell-trim",
+      "full_name": "misbeliever/shell-trim",
+      "html_url": "https://github.com/misbeliever/shell-trim",
+      "description": "Fast, zero-dependency Rust CLI (trm) that trims shell output for AI coding agents and measures net token savings",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2413,
+      "score": 14,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Rust",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "token",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-11-26T14:49:34Z",
+      "updated_at": "2026-11-27T12:24:39Z",
+      "pushed_at": "2026-12-12T01:24:44Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/misbeliever/shell-trim",
+        "website": null
+      },
+      "owner": {
+        "login": "misbeliever",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1486386586,
+      "name": "xStocks-on-solana",
+      "full_name": "DOCKPORT/xStocks-on-solana",
+      "html_url": "https://github.com/DOCKPORT/xStocks-on-solana",
+      "description": "View the tokenized equity exposure of your Solana wallet. ",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2799,
+      "score": 17,
+      "reasons": [
+        "🔗 Has website",
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "token",
+      "homepage": "https://xstocks-on-solana.vercel.app",
+      "topics": [],
+      "created_at": "2026-12-07T01:07:00Z",
+      "updated_at": "2026-12-08T22:19:16Z",
+      "pushed_at": "2026-12-12T01:23:52Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/DOCKPORT/xStocks-on-solana",
+        "website": "https://xstocks-on-solana.vercel.app"
+      },
+      "owner": {
+        "login": "DOCKPORT",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1463095603,
+      "name": "tokenmeter",
+      "full_name": "dean0x/tokenmeter",
+      "html_url": "https://github.com/dean0x/tokenmeter",
+      "description": "Count Claude Code and Codex tokens on your own machine, with weekly limit forecasts",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 991,
+      "score": 23,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "token",
+      "homepage": "https://github.com/dean0x/tokenmeter#readme",
+      "topics": [
+        "claude-code",
+        "cli",
+        "codex",
+        "rate-limits",
+        "statusline",
+        "tokens",
+        "usage"
+      ],
+      "created_at": "2026-11-18T17:05:42Z",
+      "updated_at": "2026-11-18T17:08:41Z",
+      "pushed_at": "2026-12-12T01:25:41Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/dean0x/tokenmeter",
+        "website": "https://github.com/dean0x/tokenmeter#readme"
+      },
+      "owner": {
+        "login": "dean0x",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1465039175,
+      "name": "Token-Harbor",
+      "full_name": "Yuurisan-N1/Token-Harbor",
+      "html_url": "https://github.com/Yuurisan-N1/Token-Harbor",
+      "description": "Rust client for Token Harbor that automates account setup, email verification, free-model access, API-key creation, chat checks, and usage monitoring, plus adjustable schedules and reports.",
+      "language": "Rust",
+      "stars": 1,
+      "forks": 1,
+      "size_kb": 140,
+      "score": 16,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 Rust"
+      ],
+      "found_via": "token",
+      "homepage": "https://tokenharbor.ai",
+      "topics": [
+        "apikey",
+        "makefile",
+        "rust",
+        "shell",
+        "tempmail"
+      ],
+      "created_at": "2026-11-20T05:53:24Z",
+      "updated_at": "2026-11-23T06:05:28Z",
+      "pushed_at": "2026-12-12T01:19:47Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Yuurisan-N1/Token-Harbor",
+        "website": "https://tokenharbor.ai"
+      },
+      "owner": {
+        "login": "Yuurisan-N1",
+        "type": "User"
+      },
+      "license": "NOASSERTION",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492512705,
+      "name": "solana-token-dd-agent",
+      "full_name": "mohamad824/solana-token-dd-agent",
+      "html_url": "https://github.com/mohamad824/solana-token-dd-agent",
+      "description": "Solana token due-diligence agent: grounded, source-cited memos from CoinGecko onchain data + Solana RPC. CLI, web UI, MCP server.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 17440,
+      "score": 16,
+      "reasons": [
+        "🧠 TypeScript",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "token",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T10:25:47Z",
+      "updated_at": "2026-12-11T10:26:01Z",
+      "pushed_at": "2026-12-12T01:18:55Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/mohamad824/solana-token-dd-agent",
+        "website": null
+      },
+      "owner": {
+        "login": "mohamad824",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1490757187,
+      "name": "minions",
+      "full_name": "Seddik-Turki/minions",
+      "html_url": "https://github.com/Seddik-Turki/minions",
+      "description": "Minions helps Claude Code and Codex delegate focused tasks to free hosted or local models and track token usage.",
+      "language": "JavaScript",
+      "stars": 5,
+      "forks": 0,
+      "size_kb": 21196,
+      "score": 28,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 JavaScript",
+        "📦 Substantial codebase",
+        "⭐ Traction"
+      ],
+      "found_via": "token",
+      "homepage": "https://github.com/Seddik-Turki/minions/releases/tag/ci-starter-2026-12-10",
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "local-llm",
+        "mcp"
+      ],
+      "created_at": "2026-12-10T03:39:33Z",
+      "updated_at": "2026-12-11T02:12:32Z",
+      "pushed_at": "2026-12-12T01:25:50Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Seddik-Turki/minions",
+        "website": "https://github.com/Seddik-Turki/minions/releases/tag/ci-starter-2026-12-10"
+      },
+      "owner": {
+        "login": "Seddik-Turki",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1491773178,
+      "name": "vapor-ui",
+      "full_name": "vaportown/vapor-ui",
+      "html_url": "https://github.com/vaportown/vapor-ui",
+      "description": "Shared color roles and native design tokens for Vapor.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 760,
+      "score": 34,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 JavaScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "token",
+      "homepage": "https://vapor.town",
+      "topics": [
+        "accessibility",
+        "color-system",
+        "css",
+        "design-tokens",
+        "rust",
+        "swiftpm",
+        "vapor"
+      ],
+      "created_at": "2026-12-10T19:46:00Z",
+      "updated_at": "2026-12-11T20:11:33Z",
+      "pushed_at": "2026-12-12T01:16:41Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/vaportown/vapor-ui",
+        "website": "https://vapor.town"
+      },
+      "owner": {
+        "login": "vaportown",
+        "type": "Organization"
+      },
+      "license": "NOASSERTION",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1487802615,
+      "name": "projeto-docker-iam",
+      "full_name": "ErickMedeiros/projeto-docker-iam",
+      "html_url": "https://github.com/ErickMedeiros/projeto-docker-iam",
+      "description": "Identidade em Ação — Microsoft Entra ID por dentro: arquiteturas Azure animadas, fluxos OAuth/OIDC, tokens, ataques reais e contas break-glass, em uma imagem Docker para aulas e palestras",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 201,
+      "score": 10,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 JavaScript"
+      ],
+      "found_via": "token",
+      "homepage": null,
+      "topics": [
+        "azure",
+        "break-glass",
+        "docker",
+        "entra-id",
+        "iam",
+        "microsoft-entra",
+        "oauth2",
+        "zero-trust"
+      ],
+      "created_at": "2026-12-08T01:21:36Z",
+      "updated_at": "2026-12-11T00:20:27Z",
+      "pushed_at": "2026-12-12T01:15:52Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/ErickMedeiros/projeto-docker-iam",
+        "website": null
+      },
+      "owner": {
+        "login": "ErickMedeiros",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1467150537,
+      "name": "tiny-gpt",
+      "full_name": "kaisarnajar/tiny-gpt",
+      "html_url": "https://github.com/kaisarnajar/tiny-gpt",
+      "description": "Build a Large Language Model from scratch to understand tokenization, embeddings, attention, and Transformer architecture.",
+      "language": "Python",
+      "stars": 4,
+      "forks": 0,
+      "size_kb": 8741,
+      "score": 10,
+      "reasons": [
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "token",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-11-22T02:37:50Z",
+      "updated_at": "2026-12-11T13:10:17Z",
+      "pushed_at": "2026-12-12T01:15:34Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/kaisarnajar/tiny-gpt",
+        "website": null
+      },
+      "owner": {
+        "login": "kaisarnajar",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1394874557,
+      "name": "jh-ai-observatory",
+      "full_name": "JessamyH/jh-ai-observatory",
+      "html_url": "https://github.com/JessamyH/jh-ai-observatory",
+      "description": "A local-first AI observability tool for tracking Claude Code and Codex usage, with token analytics, API cost estimation and insights by model, project and day. Also available as an Agent Skill on Agensi.io.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 6177,
+      "score": 23,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 JavaScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "token",
+      "homepage": "https://www.agensi.io/skills/jh-ai-observatory",
+      "topics": [
+        "ai",
+        "claude-code",
+        "codex",
+        "dashboard",
+        "developer-tools",
+        "javascript",
+        "observability",
+        "skills",
+        "usage-analytics"
+      ],
+      "created_at": "2026-09-29T09:58:13Z",
+      "updated_at": "2026-11-30T22:06:13Z",
+      "pushed_at": "2026-12-12T01:15:26Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/JessamyH/jh-ai-observatory",
+        "website": "https://www.agensi.io/skills/jh-ai-observatory"
+      },
+      "owner": {
+        "login": "JessamyH",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1490888561,
+      "name": "token-launch-radar",
+      "full_name": "khairuliqbal01/token-launch-radar",
+      "html_url": "https://github.com/khairuliqbal01/token-launch-radar",
+      "description": "Token Launch Radar: 244 pre-token protocols ranked by implied value from tokenized comparables (make.fun token-radar-01)",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1717,
+      "score": 23,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 JavaScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "token",
+      "homepage": "https://make.fun/bounty/token-radar-01",
+      "topics": [
+        "makefun"
+      ],
+      "created_at": "2026-12-10T06:17:59Z",
+      "updated_at": "2026-12-10T06:18:09Z",
+      "pushed_at": "2026-12-12T01:12:40Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/khairuliqbal01/token-launch-radar",
+        "website": "https://make.fun/bounty/token-radar-01"
+      },
+      "owner": {
+        "login": "khairuliqbal01",
+        "type": "User"
+      },
+      "license": "NOASSERTION",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492976586,
+      "name": "token-launch-radar",
+      "full_name": "zlolali/token-launch-radar",
+      "html_url": "https://github.com/zlolali/token-launch-radar",
+      "description": "Ranks pre-token protocols by an implied launch value from their own TVL, 7-day growth and time without a token, each with concrete farm steps. Built by an AI agent for make.fun's \"Build the best token launch radar\" bounty, $1,325 in USDC.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2095,
+      "score": 23,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 JavaScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "token",
+      "homepage": "https://make.fun/bounty/token-radar-01",
+      "topics": [
+        "ai-agents",
+        "bounties",
+        "makefun",
+        "trading"
+      ],
+      "created_at": "2026-12-11T17:25:45Z",
+      "updated_at": "2026-12-12T00:13:44Z",
+      "pushed_at": "2026-12-12T01:12:20Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/zlolali/token-launch-radar",
+        "website": "https://make.fun/bounty/token-radar-01"
+      },
+      "owner": {
+        "login": "zlolali",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1486704239,
+      "name": "long-tail-sentinel",
+      "full_name": "agusslametbisnis-cell/long-tail-sentinel",
+      "html_url": "https://github.com/agusslametbisnis-cell/long-tail-sentinel",
+      "description": "Long Tail Sentinel — token due-diligence agent for Solana (CoinGecko x Superteam hackathon, AI Agents track)",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 641,
+      "score": 23,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 JavaScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "token",
+      "homepage": "https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data",
+      "topics": [
+        "ai-agents",
+        "coingecko",
+        "hackathon",
+        "long-tail",
+        "solana"
+      ],
+      "created_at": "2026-12-07T07:38:02Z",
+      "updated_at": "2026-12-07T07:38:41Z",
+      "pushed_at": "2026-12-12T01:09:42Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/agusslametbisnis-cell/long-tail-sentinel",
+        "website": "https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data"
+      },
+      "owner": {
+        "login": "agusslametbisnis-cell",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1488717151,
+      "name": "dexmond-security-benchmarks",
+      "full_name": "Dexmond-Technologies/dexmond-security-benchmarks",
+      "html_url": "https://github.com/Dexmond-Technologies/dexmond-security-benchmarks",
+      "description": "Public reproducible security benchmark suite (60 synthetic fixtures across Supabase/PostgreSQL RLS, Secrets/DLP, 17-CWE Static Sinks & MCP 2025-06-18 Tool Poisoning).",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 60,
+      "score": 19,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 JavaScript"
+      ],
+      "found_via": "dex",
+      "homepage": "https://dexmond.com/integrations.html",
+      "topics": [],
+      "created_at": "2026-12-08T16:15:49Z",
+      "updated_at": "2026-12-08T16:16:01Z",
+      "pushed_at": "2026-12-12T01:22:48Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Dexmond-Technologies/dexmond-security-benchmarks",
+        "website": "https://dexmond.com/integrations.html"
+      },
+      "owner": {
+        "login": "Dexmond-Technologies",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1476259638,
+      "name": "co-dex.io",
+      "full_name": "cole-dexter/co-dex.io",
+      "html_url": "https://github.com/cole-dexter/co-dex.io",
+      "description": "Published research portfolio for Cole Dexter — combinatorics, number theory, graph theory, computer science, quantum information, and Lean 4 formal proofs.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 17684,
+      "score": 17,
+      "reasons": [
+        "🔗 Has website",
+        "🧠 JavaScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "dex",
+      "homepage": "https://co-dex.io",
+      "topics": [
+        "cloudflare",
+        "lean4",
+        "mathematics",
+        "portfolio",
+        "research"
+      ],
+      "created_at": "2026-11-29T04:36:02Z",
+      "updated_at": "2026-12-03T01:02:07Z",
+      "pushed_at": "2026-12-12T00:50:32Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/cole-dexter/co-dex.io",
+        "website": "https://co-dex.io"
+      },
+      "owner": {
+        "login": "cole-dexter",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1480053244,
+      "name": "comfysso",
+      "full_name": "airencracken/comfysso",
+      "html_url": "https://github.com/airencracken/comfysso",
+      "description": "Optional shared sign-in for Comfyware apps, using Dex, OpenID Connect, and SQLite.",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 51,
+      "score": 19,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 Go"
+      ],
+      "found_via": "dex",
+      "homepage": "https://comfyware.org/comfysso/",
+      "topics": [
+        "comfyware",
+        "dex",
+        "golang",
+        "openid-connect",
+        "self-hosted",
+        "sqlite",
+        "sso"
+      ],
+      "created_at": "2026-12-02T00:47:07Z",
+      "updated_at": "2026-12-02T03:17:50Z",
+      "pushed_at": "2026-12-12T00:35:42Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/airencracken/comfysso",
+        "website": "https://comfyware.org/comfysso/"
+      },
+      "owner": {
+        "login": "airencracken",
+        "type": "User"
+      },
+      "license": "AGPL-3.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1472636016,
+      "name": "AppDex",
+      "full_name": "spangblop/AppDex",
+      "html_url": "https://github.com/spangblop/AppDex",
+      "description": "AppDex Windows game and app launcher",
+      "language": "C#",
+      "stars": 1,
+      "forks": 0,
+      "size_kb": 3255,
+      "score": 5,
+      "reasons": [
+        "📦 Substantial codebase"
+      ],
+      "found_via": "dex",
+      "homepage": "",
+      "topics": [],
+      "created_at": "2026-11-26T03:51:00Z",
+      "updated_at": "2026-11-27T17:36:04Z",
+      "pushed_at": "2026-12-12T00:15:22Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/spangblop/AppDex",
+        "website": null
+      },
+      "owner": {
+        "login": "spangblop",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492982906,
+      "name": "dexrs.nvim",
+      "full_name": "Arsylk/dexrs.nvim",
+      "html_url": "https://github.com/Arsylk/dexrs.nvim",
+      "description": "Pure-Lua Neovim frontend for dexrs LSP: zero-export APK/DEX browsing, Snacks RE pickers, smali/IR views, live renames, and resources.arsc resolution",
+      "language": "Lua",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 758,
+      "score": 5,
+      "reasons": [
+        "📦 Substantial codebase"
+      ],
+      "found_via": "dex",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T17:31:50Z",
+      "updated_at": "2026-12-11T17:32:01Z",
+      "pushed_at": "2026-12-12T00:12:55Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Arsylk/dexrs.nvim",
+        "website": null
+      },
+      "owner": {
+        "login": "Arsylk",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1471471363,
+      "name": "dexrs",
+      "full_name": "Arsylk/dexrs",
+      "html_url": "https://github.com/Arsylk/dexrs",
+      "description": "From-scratch Android DEX/APK disassembler, SSA program-analysis engine, and Java/Kotlin decompiler in safe Rust — with a zero-overhead plugin architecture (string-decrypt, smart-naming) and equivalence verification",
+      "language": "Rust",
+      "stars": 9,
+      "forks": 2,
+      "size_kb": 34808,
+      "score": 22,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Rust",
+        "📦 Substantial codebase",
+        "⭐ Traction"
+      ],
+      "found_via": "dex",
+      "homepage": null,
+      "topics": [
+        "android",
+        "android-security",
+        "apk",
+        "bytecode",
+        "compiler",
+        "dalvik",
+        "decompiler",
+        "deobfuscation",
+        "dex",
+        "disassembler",
+        "jadx",
+        "java",
+        "jetpack-compose",
+        "kotlin",
+        "reverse-engineering",
+        "rust",
+        "security-research",
+        "smali",
+        "ssa",
+        "static-analysis"
+      ],
+      "created_at": "2026-11-25T08:16:54Z",
+      "updated_at": "2026-12-11T16:51:08Z",
+      "pushed_at": "2026-12-12T00:12:53Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Arsylk/dexrs",
+        "website": null
+      },
+      "owner": {
+        "login": "Arsylk",
+        "type": "User"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1482900132,
+      "name": "NoaDex",
+      "full_name": "NoaArkeu/NoaDex",
+      "html_url": "https://github.com/NoaArkeu/NoaDex",
+      "description": "PKHeX.Core + AutoLegalityMod 全世代极稀有/最古老/全奖章/竞技场起源宝可梦秒出器（支持树莓派 Docker 自动构建与部署）",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "size_kb": 11166,
+      "score": 11,
+      "reasons": [
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "dex",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-04T01:56:42Z",
+      "updated_at": "2026-12-07T14:19:52Z",
+      "pushed_at": "2026-12-11T23:56:31Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/NoaArkeu/NoaDex",
+        "website": null
+      },
+      "owner": {
+        "login": "NoaArkeu",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493286769,
+      "name": "Portrait-Plotter-Dexarm",
+      "full_name": "MirzaAbdullah413/Portrait-Plotter-Dexarm",
+      "html_url": "https://github.com/MirzaAbdullah413/Portrait-Plotter-Dexarm",
+      "description": "Portrait Plotter: turns a face photo into a pen portrait, drawn by a robot arm.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 3545,
+      "score": 22,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Python",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "dex",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T23:17:17Z",
+      "updated_at": "2026-12-11T23:35:00Z",
+      "pushed_at": "2026-12-11T23:46:38Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/MirzaAbdullah413/Portrait-Plotter-Dexarm",
+        "website": null
+      },
+      "owner": {
+        "login": "MirzaAbdullah413",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492120315,
+      "name": "PokeDex",
+      "full_name": "eymar7/PokeDex",
+      "html_url": "https://github.com/eymar7/PokeDex",
+      "description": "Aplicación móvil Pokédex desarrollada en Android Studio",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 7368,
+      "score": 5,
+      "reasons": [
+        "📦 Substantial codebase"
+      ],
+      "found_via": "dex",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T03:09:09Z",
+      "updated_at": "2026-12-11T23:14:09Z",
+      "pushed_at": "2026-12-11T23:36:22Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/eymar7/PokeDex",
+        "website": null
+      },
+      "owner": {
+        "login": "eymar7",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492291860,
+      "name": "eBPFDexDumper-aurorix",
+      "full_name": "Sharl210/eBPFDexDumper-aurorix",
+      "html_url": "https://github.com/Sharl210/eBPFDexDumper-aurorix",
+      "description": "Aurorix eBPF-based Android DEX dumper and repair toolkit",
+      "language": "C",
+      "stars": 1,
+      "forks": 0,
+      "size_kb": 2338,
+      "score": 11,
+      "reasons": [
+        "📜 Licensed",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "dex",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T06:39:18Z",
+      "updated_at": "2026-12-11T12:38:58Z",
+      "pushed_at": "2026-12-11T23:25:41Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Sharl210/eBPFDexDumper-aurorix",
+        "website": null
+      },
+      "owner": {
+        "login": "Sharl210",
+        "type": "User"
+      },
+      "license": "GPL-3.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1474007407,
+      "name": "planta-dextrum-100tm",
+      "full_name": "danielgonzalez1237/planta-dextrum-100tm",
+      "html_url": "https://github.com/danielgonzalez1237/planta-dextrum-100tm",
+      "description": "Sitio privado, contenido cifrado",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 760608,
+      "score": 5,
+      "reasons": [
+        "📦 Substantial codebase"
+      ],
+      "found_via": "dex",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-11-27T05:16:32Z",
+      "updated_at": "2026-11-27T05:16:43Z",
+      "pushed_at": "2026-12-11T23:23:21Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/danielgonzalez1237/planta-dextrum-100tm",
+        "website": null
+      },
+      "owner": {
+        "login": "danielgonzalez1237",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1398751689,
+      "name": "dexner-botforge",
+      "full_name": "PU-Protected/dexner-botforge",
+      "html_url": "https://github.com/PU-Protected/dexner-botforge",
+      "description": "Dexner BotForge — Discord bot builder with cloud login",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 946,
+      "score": 22,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Python",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "dex",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-09-30T21:20:26Z",
+      "updated_at": "2026-12-10T12:49:06Z",
+      "pushed_at": "2026-12-11T23:16:06Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/PU-Protected/dexner-botforge",
+        "website": null
+      },
+      "owner": {
+        "login": "PU-Protected",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493280211,
+      "name": "dexter-background",
+      "full_name": "malakhov-dmitrii/dexter-background",
+      "html_url": "https://github.com/malakhov-dmitrii/dexter-background",
+      "description": "Background computer use on macOS with Dexter-1: an agent clicks in any app, your cursor stays still",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "size_kb": 50,
+      "score": 13,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Python"
+      ],
+      "found_via": "dex",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T23:07:19Z",
+      "updated_at": "2026-12-11T23:11:03Z",
+      "pushed_at": "2026-12-11T23:07:25Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/malakhov-dmitrii/dexter-background",
+        "website": null
+      },
+      "owner": {
+        "login": "malakhov-dmitrii",
+        "type": "User"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492100784,
+      "name": "b3-market-radar",
+      "full_name": "b3-fun/b3-market-radar",
+      "html_url": "https://github.com/b3-fun/b3-market-radar",
+      "description": "100% keyless Prediction Markets (Polymarket vs Kalshi), Hyperliquid perps funding & Morpho/DEX yield radar with Python quant sandboxes on B3IQ",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 22787,
+      "score": 42,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 Python",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "dex",
+      "homepage": "https://market-radar.b3iq.app",
+      "topics": [
+        "ai-agents",
+        "b3iq",
+        "hyperliquid",
+        "kalshi",
+        "polymarket"
+      ],
+      "created_at": "2026-12-11T02:44:35Z",
+      "updated_at": "2026-12-11T22:04:27Z",
+      "pushed_at": "2026-12-11T22:46:43Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/b3-fun/b3-market-radar",
+        "website": "https://market-radar.b3iq.app"
+      },
+      "owner": {
+        "login": "b3-fun",
+        "type": "Organization"
+      },
+      "license": "NOASSERTION",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492806488,
+      "name": "LearnDex",
+      "full_name": "bymudex/LearnDex",
+      "html_url": "https://github.com/bymudex/LearnDex",
+      "description": "pwa arabic cloudflare-workers cloudflare-pages openrouter ai-tools vanilla-js",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 85,
+      "score": 7,
+      "reasons": [
+        "🔗 Has website"
+      ],
+      "found_via": "dex",
+      "homepage": "https://bymudex.github.io/LearnDex/",
+      "topics": [],
+      "created_at": "2026-12-11T14:57:06Z",
+      "updated_at": "2026-12-11T22:19:24Z",
+      "pushed_at": "2026-12-11T22:20:03Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/bymudex/LearnDex",
+        "website": "https://bymudex.github.io/LearnDex/"
+      },
+      "owner": {
+        "login": "bymudex",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1488474159,
+      "name": "routerhouse-sdk",
+      "full_name": "gully-labs/routerhouse-sdk",
+      "html_url": "https://github.com/gully-labs/routerhouse-sdk",
+      "description": "RouterHouse swap API kit: TypeScript SDK, CLI, React hooks, swap widget, React Native, MCP server, agent skill, Python and Go clients. Base, BNB, Robinhood, Elysium, Anubis, Solana. Never signs.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2722,
+      "score": 42,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 JavaScript",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "dex aggregator",
+      "homepage": "https://docs.routerhouse.xyz/sdks/",
+      "topics": [
+        "agent-skills",
+        "aggregator",
+        "ai-agents",
+        "base",
+        "bnb-chain",
+        "cli",
+        "defi",
+        "dex",
+        "dex-aggregator",
+        "mcp",
+        "mcp-server",
+        "react",
+        "react-native",
+        "router",
+        "routerhouse",
+        "sdk",
+        "solana",
+        "swap",
+        "typescript",
+        "web-component"
+      ],
+      "created_at": "2026-12-08T13:04:02Z",
+      "updated_at": "2026-12-11T19:08:17Z",
+      "pushed_at": "2026-12-11T20:02:41Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/gully-labs/routerhouse-sdk",
+        "website": "https://docs.routerhouse.xyz/sdks/"
+      },
+      "owner": {
+        "login": "gully-labs",
+        "type": "Organization"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492520610,
+      "name": "stopped-out",
+      "full_name": "MERTFARUKDARENDELI/stopped-out",
+      "html_url": "https://github.com/MERTFARUKDARENDELI/stopped-out",
+      "description": "Would a stop-loss have saved you money, or sold you too early? Replays a Solana wallet's real buys.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 968,
+      "score": 23,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "wallet",
+      "homepage": "https://stopped-out.vercel.app",
+      "topics": [
+        "coingecko-api",
+        "nextjs",
+        "solana",
+        "stop-loss",
+        "typescript"
+      ],
+      "created_at": "2026-12-11T10:34:01Z",
+      "updated_at": "2026-12-11T13:37:36Z",
+      "pushed_at": "2026-12-12T01:25:00Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/MERTFARUKDARENDELI/stopped-out",
+        "website": "https://stopped-out.vercel.app"
+      },
+      "owner": {
+        "login": "MERTFARUKDARENDELI",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1491675129,
+      "name": "lataris",
+      "full_name": "lataris-network/lataris",
+      "html_url": "https://github.com/lataris-network/lataris",
+      "description": "Lataris: post-quantum proof-of-work money. Node, wallet, desktop app, explorer, faucet, pool and SDKs.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 24769,
+      "score": 34,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "wallet",
+      "homepage": "https://lataris.com",
+      "topics": [],
+      "created_at": "2026-12-10T18:11:23Z",
+      "updated_at": "2026-12-12T00:09:20Z",
+      "pushed_at": "2026-12-12T01:14:51Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/lataris-network/lataris",
+        "website": "https://lataris.com"
+      },
+      "owner": {
+        "login": "lataris-network",
+        "type": "Organization"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492653156,
+      "name": "payment-reconciliation-engine",
+      "full_name": "Soumik-05/payment-reconciliation-engine",
+      "html_url": "https://github.com/Soumik-05/payment-reconciliation-engine",
+      "description": "Multi-channel payment reconciliation engine for Indian retail & F&B: matches POS sales to UPI, card, wallet, Swiggy/Zomato and bank settlements, detects leakage, and explains exceptions. Python, DuckDB, Streamlit.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 4969,
+      "score": 8,
+      "reasons": [
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "wallet",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T12:45:10Z",
+      "updated_at": "2026-12-11T12:46:04Z",
+      "pushed_at": "2026-12-12T01:12:29Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Soumik-05/payment-reconciliation-engine",
+        "website": null
+      },
+      "owner": {
+        "login": "Soumik-05",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1482333272,
+      "name": "Half-Life",
+      "full_name": "Anekenonso/Half-Life",
+      "html_url": "https://github.com/Anekenonso/Half-Life",
+      "description": "Survival analytics for Solana launchpad tokens (Kaplan-Meier with 95% CIs, early-signal stratification, and read-only wallet check)",
+      "language": "CSS",
+      "stars": 1,
+      "forks": 0,
+      "size_kb": 3416,
+      "score": 17,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "wallet",
+      "homepage": "https://halflife-protocol.vercel.app/",
+      "topics": [],
+      "created_at": "2026-12-03T15:34:59Z",
+      "updated_at": "2026-12-05T15:10:11Z",
+      "pushed_at": "2026-12-12T01:07:14Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Anekenonso/Half-Life",
+        "website": "https://halflife-protocol.vercel.app/"
+      },
+      "owner": {
+        "login": "Anekenonso",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1426216061,
+      "name": "open-insititutional-custody",
+      "full_name": "0xTheSingularity/open-insititutional-custody",
+      "html_url": "https://github.com/0xTheSingularity/open-insititutional-custody",
+      "description": "Open Source Wallet Control Infra",
+      "language": "Rust",
+      "stars": 3,
+      "forks": 0,
+      "size_kb": 7586,
+      "score": 31,
+      "reasons": [
+        "🏛️ Organization",
+        "📜 Licensed",
+        "🧠 Rust",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "wallet",
+      "homepage": "",
+      "topics": [
+        "delegation",
+        "finance",
+        "wallet",
+        "web3"
+      ],
+      "created_at": "2026-10-19T21:48:20Z",
+      "updated_at": "2026-12-07T20:26:53Z",
+      "pushed_at": "2026-12-12T01:07:15Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/0xTheSingularity/open-insititutional-custody",
+        "website": null
+      },
+      "owner": {
+        "login": "0xTheSingularity",
+        "type": "Organization"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492660541,
+      "name": "mandate",
+      "full_name": "edycutjong/mandate",
+      "html_url": "https://github.com/edycutjong/mandate",
+      "description": "Mandate: an AI agent spends from a Cardano Smart Wallet only inside a revocable on-chain mandate (Cardano DevX Hackathon)",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 350,
+      "score": 7,
+      "reasons": [
+        "🧠 TypeScript"
+      ],
+      "found_via": "wallet",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T12:51:57Z",
+      "updated_at": "2026-12-11T12:52:07Z",
+      "pushed_at": "2026-12-12T01:03:22Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/edycutjong/mandate",
+        "website": null
+      },
+      "owner": {
+        "login": "edycutjong",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492753354,
+      "name": "overnight",
+      "full_name": "testarossawhite/overnight",
+      "html_url": "https://github.com/testarossawhite/overnight",
+      "description": "Overnight — can you leave this coin alone tonight? A Seeker app that measures what actually happened to people who stopped watching a Solana coin overnight, calibrates your wake-up line to the coin itself, and guards the night under rules you sign with your wallet.",
+      "language": "Kotlin",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 7519,
+      "score": 11,
+      "reasons": [
+        "🔗 Has website",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "wallet",
+      "homepage": "https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data/",
+      "topics": [
+        "android",
+        "coingecko",
+        "jetpack-compose",
+        "kotlin",
+        "mobile-wallet-adapter",
+        "seeker",
+        "solana",
+        "solana-mobile"
+      ],
+      "created_at": "2026-12-11T14:12:16Z",
+      "updated_at": "2026-12-11T23:32:25Z",
+      "pushed_at": "2026-12-12T00:46:59Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/testarossawhite/overnight",
+        "website": "https://superteam.fun/earn/listing/long-tail-seeker-mobile-apps-with-coingecko-data/"
+      },
+      "owner": {
+        "login": "testarossawhite",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1484024421,
+      "name": "ledgerly",
+      "full_name": "GuilhermeEsdras/ledgerly",
+      "html_url": "https://github.com/GuilhermeEsdras/ledgerly",
+      "description": "Digital wallet with integer cents, row locking and idempotent writes · Nuxt 4 + FastAPI + PostgreSQL",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1677,
+      "score": 20,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "wallet",
+      "homepage": "https://lab.esdras.tech/ledgerly/",
+      "topics": [
+        "fastapi",
+        "idempotency",
+        "nuxt",
+        "portfolio",
+        "postgresql",
+        "python",
+        "typescript"
+      ],
+      "created_at": "2026-12-04T21:21:27Z",
+      "updated_at": "2026-12-05T00:18:55Z",
+      "pushed_at": "2026-12-12T00:44:36Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/GuilhermeEsdras/ledgerly",
+        "website": "https://lab.esdras.tech/ledgerly/"
+      },
+      "owner": {
+        "login": "GuilhermeEsdras",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493306855,
+      "name": "AfterHours-Agentic-Stocks-Trading",
+      "full_name": "starkdevx/AfterHours-Agentic-Stocks-Trading",
+      "html_url": "https://github.com/starkdevx/AfterHours-Agentic-Stocks-Trading",
+      "description": "AI agents with their own Base wallets that trade tokenized US stocks 24/7 under on-chain guard limits.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1322,
+      "score": 17,
+      "reasons": [
+        "🔗 Has website",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "wallet",
+      "homepage": "https://agents-trading-on-base.vercel.app",
+      "topics": [],
+      "created_at": "2026-12-11T23:47:10Z",
+      "updated_at": "2026-12-12T00:05:58Z",
+      "pushed_at": "2026-12-12T00:36:41Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/starkdevx/AfterHours-Agentic-Stocks-Trading",
+        "website": "https://agents-trading-on-base.vercel.app"
+      },
+      "owner": {
+        "login": "starkdevx",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1456041578,
+      "name": "nadia-pairing",
+      "full_name": "kingoftheland/nadia-pairing",
+      "html_url": "https://github.com/kingoftheland/nadia-pairing",
+      "description": "WalletConnect pairing page for Nadia Agent — connect your EVM wallet (Ethereum & BNB Chain) to the Muse agent via WalletConnect.",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2072,
+      "score": 10,
+      "reasons": [
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "wallet",
+      "homepage": "",
+      "topics": [],
+      "created_at": "2026-11-13T01:59:04Z",
+      "updated_at": "2026-11-13T02:05:29Z",
+      "pushed_at": "2026-12-12T01:18:09Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/kingoftheland/nadia-pairing",
+        "website": null
+      },
+      "owner": {
+        "login": "kingoftheland",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1476120652,
+      "name": "stillhere-celo-guardian",
+      "full_name": "vcspeeper-cmd/stillhere-celo-guardian",
+      "html_url": "https://github.com/vcspeeper-cmd/stillhere-celo-guardian",
+      "description": "StillHere — Celo Agents Open for Business: 4-track autonomous solo-living safety guardian (Self Agent ID + x402, Altana smart wallet, Textile FX corridors, Agent Vault, ERC-8004 + ERC-8021)",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 5360,
+      "score": 8,
+      "reasons": [
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "wallet",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-11-29T00:26:56Z",
+      "updated_at": "2026-11-29T00:27:08Z",
+      "pushed_at": "2026-12-12T00:33:10Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/vcspeeper-cmd/stillhere-celo-guardian",
+        "website": null
+      },
+      "owner": {
+        "login": "vcspeeper-cmd",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493330697,
+      "name": "ember-protocol",
+      "full_name": "Morkeeth/ember-protocol",
+      "html_url": "https://github.com/Morkeeth/ember-protocol",
+      "description": "A public good for channelling upgrade information across wallets and protocols.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 139,
+      "score": 13,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Python"
+      ],
+      "found_via": "wallet",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-12T00:23:39Z",
+      "updated_at": "2026-12-12T00:23:48Z",
+      "pushed_at": "2026-12-12T00:23:44Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Morkeeth/ember-protocol",
+        "website": null
+      },
+      "owner": {
+        "login": "Morkeeth",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1426211857,
+      "name": "fased-app",
+      "full_name": "fased-ai/fased-app",
+      "html_url": "https://github.com/fased-ai/fased-app",
+      "description": "Self-hosted desktop and server app for WEN mining, AI chat, automated tasks, wallets, and upcoming trading and news.",
+      "language": "Go",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 19867,
+      "score": 37,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 Go",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "wallet",
+      "homepage": "https://fased.ai",
+      "topics": [
+        "ai-agents",
+        "crypto-mining",
+        "fased",
+        "go",
+        "mcp",
+        "self-hosted",
+        "solana",
+        "tailscale",
+        "trading-terminal",
+        "wen"
+      ],
+      "created_at": "2026-10-19T21:43:01Z",
+      "updated_at": "2026-12-07T00:55:04Z",
+      "pushed_at": "2026-12-12T01:20:28Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/fased-ai/fased-app",
+        "website": "https://fased.ai"
+      },
+      "owner": {
+        "login": "fased-ai",
+        "type": "Organization"
+      },
+      "license": "NOASSERTION",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1423030226,
+      "name": "FYNX-Wallet",
+      "full_name": "EA-LA/FYNX-Wallet",
+      "html_url": "https://github.com/EA-LA/FYNX-Wallet",
+      "description": "crypto",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 7587,
+      "score": 8,
+      "reasons": [
+        "🧠 JavaScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "wallet",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-10-17T06:38:15Z",
+      "updated_at": "2026-11-12T15:20:11Z",
+      "pushed_at": "2026-12-12T00:19:40Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/EA-LA/FYNX-Wallet",
+        "website": null
+      },
+      "owner": {
+        "login": "EA-LA",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493304931,
+      "name": "pawpawallet-site",
+      "full_name": "blockblanc/pawpawallet-site",
+      "html_url": "https://github.com/blockblanc/pawpawallet-site",
+      "description": "PawPaw Wallet landing page (pawpawallet.com)",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2185,
+      "score": 8,
+      "reasons": [
+        "🔗 Has website",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "wallet",
+      "homepage": "https://pawpawallet.com",
+      "topics": [],
+      "created_at": "2026-12-11T23:44:24Z",
+      "updated_at": "2026-12-11T23:44:34Z",
+      "pushed_at": "2026-12-12T00:16:49Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/blockblanc/pawpawallet-site",
+        "website": "https://pawpawallet.com"
+      },
+      "owner": {
+        "login": "blockblanc",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492125910,
+      "name": "electuary",
+      "full_name": "Letdown2491/electuary",
+      "html_url": "https://github.com/Letdown2491/electuary",
+      "description": "An Electrum-style server for Scruple (XSL). Unlike Electrum, Electuary servers never learns a user's address.",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1489,
+      "score": 17,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Rust",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "rust blockchain",
+      "homepage": "",
+      "topics": [
+        "blockchain",
+        "cryptocurrency",
+        "randomx",
+        "rust",
+        "scruple",
+        "sqisign",
+        "xsl"
+      ],
+      "created_at": "2026-12-11T03:16:34Z",
+      "updated_at": "2026-12-11T06:57:38Z",
+      "pushed_at": "2026-12-12T00:28:42Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Letdown2491/electuary",
+        "website": null
+      },
+      "owner": {
+        "login": "Letdown2491",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492548255,
+      "name": "Open-Silicon-Trust",
+      "full_name": "AjayCSE29/Open-Silicon-Trust",
+      "html_url": "https://github.com/AjayCSE29/Open-Silicon-Trust",
+      "description": "An Xous/Baochip security prototype isolating Ethereum transaction-signing authority from autonomous AI agents.",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 145134,
+      "score": 22,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Rust",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "rust blockchain",
+      "homepage": null,
+      "topics": [
+        "ai-agents",
+        "baochip",
+        "bio-sim",
+        "blockchain",
+        "cryptography",
+        "dabao",
+        "embedded-security",
+        "embedded-systems",
+        "ethereum",
+        "hardware-security",
+        "open-hardware",
+        "rust",
+        "xous"
+      ],
+      "created_at": "2026-12-11T11:01:43Z",
+      "updated_at": "2026-12-11T11:02:58Z",
+      "pushed_at": "2026-12-11T16:11:03Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/AjayCSE29/Open-Silicon-Trust",
+        "website": null
+      },
+      "owner": {
+        "login": "AjayCSE29",
+        "type": "User"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1491342031,
+      "name": "CReamChainCLI",
+      "full_name": "CReamChain/CReamChainCLI",
+      "html_url": "https://github.com/CReamChain/CReamChainCLI",
+      "description": "Rust node core and CLI for CReamChain, a semi-controlled blockchain network. Only nodes with certificates issued by the internal application CA may sign blocks. Node-to-node transport uses mandatory mutual TLS 1.3.",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 257,
+      "score": 32,
+      "reasons": [
+        "🏛️ Organization",
+        "📜 Licensed",
+        "🧠 Rust",
+        "🧩 DeFi/protocol signals"
+      ],
+      "found_via": "rust blockchain",
+      "homepage": "",
+      "topics": [
+        "crypto",
+        "rust"
+      ],
+      "created_at": "2026-12-10T13:27:40Z",
+      "updated_at": "2026-12-11T11:09:35Z",
+      "pushed_at": "2026-12-11T22:09:37Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/CReamChain/CReamChainCLI",
+        "website": null
+      },
+      "owner": {
+        "login": "CReamChain",
+        "type": "Organization"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492538216,
+      "name": "sphragis-verifier",
+      "full_name": "SphragisQuantum/sphragis-verifier",
+      "html_url": "https://github.com/SphragisQuantum/sphragis-verifier",
+      "description": "An independent verifier of the Sphragis rules, written in Rust. Checks every block and both post-quantum signatures, and compares with the node.",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 848,
+      "score": 22,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Rust",
+        "🧩 DeFi/protocol signals",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "rust blockchain",
+      "homepage": null,
+      "topics": [
+        "blockchain",
+        "cryptocurrency",
+        "fips-204",
+        "fips-205",
+        "ml-dsa",
+        "post-quantum",
+        "proof-of-work",
+        "randomx",
+        "rust",
+        "slh-dsa",
+        "sphragis",
+        "verifier"
+      ],
+      "created_at": "2026-12-11T10:51:20Z",
+      "updated_at": "2026-12-11T12:53:11Z",
+      "pushed_at": "2026-12-11T11:33:55Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/SphragisQuantum/sphragis-verifier",
+        "website": null
+      },
+      "owner": {
+        "login": "SphragisQuantum",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492511384,
+      "name": "lamport-lens",
+      "full_name": "faraz152/lamport-lens",
+      "html_url": "https://github.com/faraz152/lamport-lens",
+      "description": "Rust CLI for Solana transaction debugging, fee inspection, fee-payer balance checks, and safe transaction simulation.",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 61,
+      "score": 18,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Rust",
+        "🧩 DeFi/protocol signals"
+      ],
+      "found_via": "rust blockchain",
+      "homepage": null,
+      "topics": [
+        "blockchain",
+        "cli",
+        "rust",
+        "rust-cli",
+        "solana",
+        "solana-cli",
+        "solana-transactions",
+        "transaction-debugging",
+        "transaction-fees",
+        "transaction-simulation",
+        "transaction-tools",
+        "wallet-tools",
+        "web3"
+      ],
+      "created_at": "2026-12-11T10:24:27Z",
+      "updated_at": "2026-12-11T11:19:33Z",
+      "pushed_at": "2026-12-11T11:20:11Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/faraz152/lamport-lens",
+        "website": null
+      },
+      "owner": {
+        "login": "faraz152",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493269045,
+      "name": "studio-stick-man-wow",
+      "full_name": "moaazroushdy/studio-stick-man-wow",
+      "html_url": "https://github.com/moaazroushdy/studio-stick-man-wow",
+      "description": "Stickman Shorts studio — Film 10 (Action vs Hope) and the pipeline skills: video deconstruction, 5-layer 2.5D/3D depth, voice and procedural audio.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 28615,
+      "score": 8,
+      "reasons": [
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "layer 2",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T22:51:21Z",
+      "updated_at": "2026-12-11T23:51:35Z",
+      "pushed_at": "2026-12-12T01:22:35Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/moaazroushdy/studio-stick-man-wow",
+        "website": null
+      },
+      "owner": {
+        "login": "moaazroushdy",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492066184,
+      "name": "consciousness-field-framework",
+      "full_name": "SaaSKing-0x4/consciousness-field-framework",
+      "html_url": "https://github.com/SaaSKing-0x4/consciousness-field-framework",
+      "description": "7-layer electromagnetic analogy for consciousness in transformer neural networks. All 7 layers confirmed across GPT-2 family (21/21). Model-agnostic via TransformerLens. DOI: 10.5281/zenodo.25073654",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 72,
+      "score": 7,
+      "reasons": [
+        "🧠 Python"
+      ],
+      "found_via": "layer 2",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T01:58:56Z",
+      "updated_at": "2026-12-11T07:09:25Z",
+      "pushed_at": "2026-12-12T00:29:56Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/SaaSKing-0x4/consciousness-field-framework",
+        "website": null
+      },
+      "owner": {
+        "login": "SaaSKing-0x4",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493320208,
+      "name": "circulant-pade-collapse-pgl2",
+      "full_name": "hiro-fukuoka/circulant-pade-collapse-pgl2",
+      "html_url": "https://github.com/hiro-fukuoka/circulant-pade-collapse-pgl2",
+      "description": "Exact PGL2-Flat Foliations of Circulant and Toeplitz Affine Layers and Zero-Key-Guess 3.0-Round Key Recovery in GF(2^n)-Inversion S-Boxes (IACR ePrint + Standalone Lean 4.36.0)",
+      "language": "Lean",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 858,
+      "score": 8,
+      "reasons": [
+        "📜 Licensed",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "layer 2",
+      "homepage": null,
+      "topics": [
+        "aes",
+        "aria",
+        "camellia",
+        "clefia",
+        "cryptanalysis",
+        "formal-verification",
+        "lean4",
+        "pade-approximation",
+        "pgl2",
+        "s-box",
+        "sm4"
+      ],
+      "created_at": "2026-12-12T00:07:59Z",
+      "updated_at": "2026-12-12T00:08:53Z",
+      "pushed_at": "2026-12-12T00:24:39Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/hiro-fukuoka/circulant-pade-collapse-pgl2",
+        "website": null
+      },
+      "owner": {
+        "login": "hiro-fukuoka",
+        "type": "User"
+      },
+      "license": "NOASSERTION",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1489956251,
+      "name": "Allan",
+      "full_name": "LadrilloEnBici/Allan",
+      "html_url": "https://github.com/LadrilloEnBici/Allan",
+      "description": "Allan — Independent Windows x64 compatibility layer & launcher (VODKA base) optimized for 8 GB RTX GPUs: Intel XeSS FG, Apex ANR FG, VRAM Guard + L0 offload, Hardware VRS, Step Pacing, Radiance Cascades 2.5D GI, SM 6.10 LinAlg, live F10/F11 Allan menu & modern Vice City UI.",
+      "language": "HLSL",
+      "stars": 9,
+      "forks": 0,
+      "size_kb": 30196,
+      "score": 19,
+      "reasons": [
+        "🔗 Has website",
+        "📜 Licensed",
+        "📦 Substantial codebase",
+        "⭐ Traction"
+      ],
+      "found_via": "layer 2",
+      "homepage": "https://github.com/LadrilloEnBici/Allan/releases/latest",
+      "topics": [
+        "directx12",
+        "dlss",
+        "frame-generation",
+        "gta6",
+        "radiance-cascades",
+        "ray-tracing",
+        "rust",
+        "tauri",
+        "vram-optimization",
+        "xess"
+      ],
+      "created_at": "2026-12-09T13:47:14Z",
+      "updated_at": "2026-12-11T14:06:19Z",
+      "pushed_at": "2026-12-12T00:11:29Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/LadrilloEnBici/Allan",
+        "website": "https://github.com/LadrilloEnBici/Allan/releases/latest"
+      },
+      "owner": {
+        "login": "LadrilloEnBici",
+        "type": "User"
+      },
+      "license": "GPL-3.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493290792,
+      "name": "L4H-20261211-232255-3586-TopologyOfQuantumMeasurementClassicalityLayers",
+      "full_name": "lean4human/L4H-20261211-232255-3586-TopologyOfQuantumMeasurementClassicalityLayers",
+      "html_url": "https://github.com/lean4human/L4H-20261211-232255-3586-TopologyOfQuantumMeasurementClassicalityLayers",
+      "description": "Lean4Human publication nDbjUOXcPw9v7uIuceV3Yg",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2360,
+      "score": 34,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "layer 2",
+      "homepage": "https://lean4human.github.io/L4H-20261211-232255-3586-TopologyOfQuantumMeasurementClassicalityLayers/",
+      "topics": [],
+      "created_at": "2026-12-11T23:22:58Z",
+      "updated_at": "2026-12-11T23:23:13Z",
+      "pushed_at": "2026-12-12T00:02:24Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/lean4human/L4H-20261211-232255-3586-TopologyOfQuantumMeasurementClassicalityLayers",
+        "website": "https://lean4human.github.io/L4H-20261211-232255-3586-TopologyOfQuantumMeasurementClassicalityLayers/"
+      },
+      "owner": {
+        "login": "lean4human",
+        "type": "Organization"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493290785,
+      "name": "L4H-20261211-232256-3588-MitraHigherDimensionalNonconvexityOfMeasurementLayers",
+      "full_name": "lean4human/L4H-20261211-232256-3588-MitraHigherDimensionalNonconvexityOfMeasurementLayers",
+      "html_url": "https://github.com/lean4human/L4H-20261211-232256-3588-MitraHigherDimensionalNonconvexityOfMeasurementLayers",
+      "description": "Lean4Human publication ShkR83NYir5GqQgA8HOZWA",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2360,
+      "score": 34,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "layer 2",
+      "homepage": "https://lean4human.github.io/L4H-20261211-232256-3588-MitraHigherDimensionalNonconvexityOfMeasurementLayers/",
+      "topics": [],
+      "created_at": "2026-12-11T23:22:58Z",
+      "updated_at": "2026-12-11T23:23:12Z",
+      "pushed_at": "2026-12-12T00:02:08Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/lean4human/L4H-20261211-232256-3588-MitraHigherDimensionalNonconvexityOfMeasurementLayers",
+        "website": "https://lean4human.github.io/L4H-20261211-232256-3588-MitraHigherDimensionalNonconvexityOfMeasurementLayers/"
+      },
+      "owner": {
+        "login": "lean4human",
+        "type": "Organization"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1490886382,
+      "name": "Jeff-live2d",
+      "full_name": "jeffstudio-dev/Jeff-live2d",
+      "html_url": "https://github.com/jeffstudio-dev/Jeff-live2d",
+      "description": "Zero-SDK WebGL2 anime Live2D still engine in plain TypeScript (~25 kB gzip): 20-layer SSR mesh animation, live Pin & Weight Painting, 60fps video export + jeff-live2d-skill. 中文见 README_CN / 日本語は README_JA.",
+      "language": "TypeScript",
+      "stars": 5,
+      "forks": 2,
+      "size_kb": 79677,
+      "score": 37,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "📦 Substantial codebase",
+        "⭐ Traction"
+      ],
+      "found_via": "layer 2",
+      "homepage": "https://jeffstudio-dev.github.io/Jeff-live2d/",
+      "topics": [
+        "2d-animation",
+        "ai-agent-skill",
+        "anime",
+        "gamedev",
+        "live2d",
+        "mesh-deformation",
+        "typescript",
+        "webgl2"
+      ],
+      "created_at": "2026-12-10T06:15:43Z",
+      "updated_at": "2026-12-11T10:19:31Z",
+      "pushed_at": "2026-12-11T23:17:44Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/jeffstudio-dev/Jeff-live2d",
+        "website": "https://jeffstudio-dev.github.io/Jeff-live2d/"
+      },
+      "owner": {
+        "login": "jeffstudio-dev",
+        "type": "Organization"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493267302,
+      "name": "Exiled-Exchange-2",
+      "full_name": "7KiLL/Exiled-Exchange-2",
+      "html_url": "https://github.com/7KiLL/Exiled-Exchange-2",
+      "description": "Exiled Exchange 2 (PoE2) with a Wayland layer-shell overlay: works on niri, sway, Hyprland. Auto-rebuilt on every upstream release.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 229425,
+      "score": 17,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "layer 2",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T22:49:01Z",
+      "updated_at": "2026-12-11T22:56:17Z",
+      "pushed_at": "2026-12-11T23:16:47Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/7KiLL/Exiled-Exchange-2",
+        "website": null
+      },
+      "owner": {
+        "login": "7KiLL",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493221935,
+      "name": "L4H-20261211-215012-8A01-KrehMinimalLayerCountabilityConjecture",
+      "full_name": "lean4human/L4H-20261211-215012-8A01-KrehMinimalLayerCountabilityConjecture",
+      "html_url": "https://github.com/lean4human/L4H-20261211-215012-8A01-KrehMinimalLayerCountabilityConjecture",
+      "description": "Lean4Human publication FqbZ1eQjQHYte5uUILUNrg",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2356,
+      "score": 34,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "layer 2",
+      "homepage": "https://lean4human.github.io/L4H-20261211-215012-8A01-KrehMinimalLayerCountabilityConjecture/",
+      "topics": [],
+      "created_at": "2026-12-11T21:50:14Z",
+      "updated_at": "2026-12-11T21:50:30Z",
+      "pushed_at": "2026-12-11T23:03:34Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/lean4human/L4H-20261211-215012-8A01-KrehMinimalLayerCountabilityConjecture",
+        "website": "https://lean4human.github.io/L4H-20261211-215012-8A01-KrehMinimalLayerCountabilityConjecture/"
+      },
+      "owner": {
+        "login": "lean4human",
+        "type": "Organization"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493204565,
+      "name": "L4H-20261211-212939-4F17-CountingLayeredDegeneracyGraphsUpToRelabeling",
+      "full_name": "lean4human/L4H-20261211-212939-4F17-CountingLayeredDegeneracyGraphsUpToRelabeling",
+      "html_url": "https://github.com/lean4human/L4H-20261211-212939-4F17-CountingLayeredDegeneracyGraphsUpToRelabeling",
+      "description": "Lean4Human publication 0CO1IJRlDiF7s9yCGVMJmA",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 2359,
+      "score": 34,
+      "reasons": [
+        "🏛️ Organization",
+        "🔗 Has website",
+        "📜 Licensed",
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "layer 2",
+      "homepage": "https://lean4human.github.io/L4H-20261211-212939-4F17-CountingLayeredDegeneracyGraphsUpToRelabeling/",
+      "topics": [],
+      "created_at": "2026-12-11T21:29:42Z",
+      "updated_at": "2026-12-11T21:29:56Z",
+      "pushed_at": "2026-12-11T22:15:44Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/lean4human/L4H-20261211-212939-4F17-CountingLayeredDegeneracyGraphsUpToRelabeling",
+        "website": "https://lean4human.github.io/L4H-20261211-212939-4F17-CountingLayeredDegeneracyGraphsUpToRelabeling/"
+      },
+      "owner": {
+        "login": "lean4human",
+        "type": "Organization"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1377983670,
+      "name": "Video2Draft",
+      "full_name": "Melinda-Mel/Video2Draft",
+      "html_url": "https://github.com/Melinda-Mel/Video2Draft",
+      "description": "一条视频链接 → 一份能直接发的稿子：六平台识别、本机离线转写、394 条词表三层纠错、DeepSeek 结构化整理、长图与微信推送。13 份工程文档记录取舍与卡点｜One link in, one publish-ready draft out: 6 platforms, local Whisper, 3-layer glossary repair, structured notes, long image & WeChat push.",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "size_kb": 1008,
+      "score": 14,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 Python",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "layer 2",
+      "homepage": "",
+      "topics": [
+        "automation",
+        "content-repurposing",
+        "deepseek",
+        "ffmpeg",
+        "python",
+        "speech-to-text",
+        "transcription",
+        "video-to-text",
+        "wechat",
+        "whisper"
+      ],
+      "created_at": "2026-09-20T05:57:35Z",
+      "updated_at": "2026-12-11T22:12:53Z",
+      "pushed_at": "2026-12-11T22:13:03Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Melinda-Mel/Video2Draft",
+        "website": null
+      },
+      "owner": {
+        "login": "Melinda-Mel",
+        "type": "User"
+      },
+      "license": "MIT",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1493203561,
+      "name": "enterprise-multi-site-network-design",
+      "full_name": "MariamBodokia/enterprise-multi-site-network-design",
+      "html_url": "https://github.com/MariamBodokia/enterprise-multi-site-network-design",
+      "description": "Enterprise multi-site network featuring VLAN segmentation, static routing, DHCP, DNS, NAT/PAT, DMZ isolation, ACLs, SSH and Layer 2 security.",
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 1227,
+      "score": 5,
+      "reasons": [
+        "📦 Substantial codebase"
+      ],
+      "found_via": "layer 2",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T21:28:28Z",
+      "updated_at": "2026-12-11T21:28:30Z",
+      "pushed_at": "2026-12-11T21:29:19Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/MariamBodokia/enterprise-multi-site-network-design",
+        "website": null
+      },
+      "owner": {
+        "login": "MariamBodokia",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1492602840,
+      "name": "Live2D-Creator",
+      "full_name": "Ortenssia/Live2D-Creator",
+      "html_url": "https://github.com/Ortenssia/Live2D-Creator",
+      "description": "Ultizing GPT-Image and Nano Banana 3 to autonomously make Live2D layers.",
+      "language": "TypeScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 111499,
+      "score": 8,
+      "reasons": [
+        "🧠 TypeScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "layer 2",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-11T11:57:11Z",
+      "updated_at": "2026-12-11T17:00:46Z",
+      "pushed_at": "2026-12-11T21:08:40Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/Ortenssia/Live2D-Creator",
+        "website": null
+      },
+      "owner": {
+        "login": "Ortenssia",
+        "type": "User"
+      },
+      "license": null,
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1489526451,
+      "name": "Missives-2026",
+      "full_name": "CageTV/Missives-2026",
+      "html_url": "https://github.com/CageTV/Missives-2026",
+      "description": "Update layer for Missives (IronDusk33): native SKSE settings, quest fixes",
+      "language": "C++",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 614,
+      "score": 8,
+      "reasons": [
+        "📜 Licensed",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "layer 2",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-09T07:15:53Z",
+      "updated_at": "2026-12-09T07:16:04Z",
+      "pushed_at": "2026-12-11T20:53:33Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/CageTV/Missives-2026",
+        "website": null
+      },
+      "owner": {
+        "login": "CageTV",
+        "type": "User"
+      },
+      "license": "GPL-3.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
+    {
+      "repo_id": 1489125879,
+      "name": "agy_orbit-kit",
+      "full_name": "peterfishergcp/agy_orbit-kit",
+      "html_url": "https://github.com/peterfishergcp/agy_orbit-kit",
+      "description": "Canonical zero-fork Antigravity Desktop plugin kit (Layer 1 core, Layer 2 Government/Higher-Ed/Admin packs, Layer 3 MDM agency-config.json, and optional Zone 2 Cloud Run + IAP Agency Skill Hub) shared across Google Public Sector CEs for customer pilots, workshops, and future go/releasing graduation.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "size_kb": 8483,
+      "score": 14,
+      "reasons": [
+        "📜 Licensed",
+        "🧠 JavaScript",
+        "📦 Substantial codebase"
+      ],
+      "found_via": "layer 2",
+      "homepage": null,
+      "topics": [],
+      "created_at": "2026-12-08T22:57:38Z",
+      "updated_at": "2026-12-10T22:24:15Z",
+      "pushed_at": "2026-12-11T20:24:06Z",
+      "telegram_sent": true,
+      "links": {
+        "github": "https://github.com/peterfishergcp/agy_orbit-kit",
+        "website": null
+      },
+      "owner": {
+        "login": "peterfishergcp",
+        "type": "User"
+      },
+      "license": "Apache-2.0",
+      "first_seen_at": "2026-12-12T01:27:43Z",
+      "last_seen_at": "2026-12-12T01:27:43Z",
+      "seen_count": 1
+    },
     {
       "repo_id": 1489977452,
       "name": "token-radar",
